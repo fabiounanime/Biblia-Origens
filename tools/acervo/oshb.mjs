@@ -64,7 +64,10 @@ export function readBook(xmlPath) {
           qere.push({ text: plain(w[2]), morph: attr(w[1], "morph"), lemma: attr(w[1], "lemma"), ketiv: null, maqaf: !!w[3] });
         }
         const last = words[words.length - 1];
-        if (qere.length && last && last.ketiv !== null) {
+        if (qere.length && last?.ketiv == null) {
+          // Qere sem ketiv (2Sm 8:3, "Eufrates"): lê-se a palavra que não está escrita.
+          words.push(...qere);
+        } else if (qere.length && last) {
           const ketiv = last.ketiv;
           words.pop();
           qere[0].ketiv = ketiv;
