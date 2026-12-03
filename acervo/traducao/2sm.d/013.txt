@@ -1,0 +1,278 @@
+# 2 Samuel 13–24 — tradução direta do hebraico (Códice de Leningrado)
+# Continuação de 2 Samuel 1–12 (2sm.d/001.txt), com as mesmas convenções e formas de nomes.
+#
+# Ketiv/qere (traduzido o qere): 13:8, 13:34, 13:37, 14:7, 14:11, 14:22, 14:30, 15:8, 15:20,
+# 15:28, 16:2, 16:8, 16:10, 16:12, 16:18, 16:23 (qere sem ketiv), 17:12, 18:3, 18:8, 18:12,
+# 18:13, 18:17, 18:18, 18:20 (qere sem ketiv correspondente em כֵּן), 19:7, 19:19, 19:32, 19:41,
+# 20:5, 20:8, 20:14, 20:23, 20:25.
+
+13:1 E aconteceu, depois disso, que Absalão, filho de Davi, tinha uma irmã formosa, e o seu nome [era] Tamar; e amou-a Amnom, filho de Davi.
+13:2 E angustiou-se Amnom até adoecer por causa de Tamar, sua irmã, porque ela [era] virgem; e era difícil aos olhos de Amnom fazer-lhe alguma coisa.
+13:3 E Amnom [tinha] um amigo, e o seu nome [era] Jonadabe, filho de Simeia, irmão de Davi; e Jonadabe [era] homem muito sábio.
+13:4 E disse-lhe: Por que [estás] tu assim abatido, filho do rei, manhã após manhã? Não mo contarás? E disse-lhe Amnom: A Tamar, irmã de Absalão, meu irmão, eu amo.
+13:5 E disse-lhe Jonadabe: Deita-te no teu leito e finge-te doente; e, quando vier teu pai para ver-te, dir-lhe-ás: Venha, por favor, Tamar, minha irmã, e me faça comer pão, e prepare aos meus olhos a comida, para que eu veja e coma da sua mão.
+13:6 E deitou-se Amnom e fingiu-se doente; e veio o rei para vê-lo, e disse Amnom ao rei: Venha, por favor, Tamar, minha irmã, e faça aos meus olhos dois bolos, e comerei da sua mão.
+13:7 E enviou Davi a Tamar, à casa, dizendo: Vai, por favor, à casa de Amnom, teu irmão, e prepara-lhe a comida.
+13:8 E foi Tamar à casa de Amnom, seu irmão, e ele [estava] deitado; e tomou a massa, e amassou, e fez bolos aos seus olhos, e cozeu os bolos.
+13:9 E tomou a frigideira e despejou diante dele, e recusou comer. E disse Amnom: Fazei sair todo homem de junto de mim. E saiu todo homem de junto dele.
+13:10 E disse Amnom a Tamar: Traze a comida ao quarto, e comerei da tua mão. E tomou Tamar os bolos que fizera e levou-os a Amnom, seu irmão, ao quarto.
+13:11 E chegou-[lhos] para comer; e ele agarrou-a e disse-lhe: Vem, deita-te comigo, minha irmã.
+13:12 E disse-lhe: Não, meu irmão, não me humilhes, porque não se faz assim em Israel; não faças esta loucura.
+13:13 E eu, para onde levarei a minha afronta? E tu serás como um dos loucos em Israel. E agora, fala, por favor, ao rei, porque não me negará a ti.
+13:14 E não quis ouvir a sua voz; e foi mais forte do que ela, e humilhou-a, e deitou-se com ela.
+13:15 E odiou-a Amnom com um ódio muito grande, porque maior [era] o ódio com que a odiou do que o amor com que a amara. E disse-lhe Amnom: Levanta-te, vai.
+13:16 E disse-lhe: Não [há] razão! Maior [é] este mal de me mandares embora do que o outro que me fizeste. E não quis ouvi-la.
+13:17 E chamou o seu moço, que o servia, e disse: Lançai, por favor, esta para fora de junto de mim, e tranca a porta atrás dela.
+13:18 E sobre ela [havia] uma túnica longa, porque assim se vestiam com mantos as filhas virgens do rei. E o seu servidor a fez sair para fora e trancou a porta atrás dela.
+13:19 E tomou Tamar cinza sobre a sua cabeça, e rasgou a túnica longa que [estava] sobre ela, e pôs a sua mão sobre a cabeça, e foi andando e clamando.
+13:20 E disse-lhe Absalão, seu irmão: Acaso Amnom, teu irmão, esteve contigo? E agora, minha irmã, cala-te; teu irmão [é] ele; não ponhas o teu coração nesta coisa. E ficou Tamar, e desolada, na casa de Absalão, seu irmão.
+13:21 E o rei Davi ouviu todas estas coisas e irou-se muito.
+13:22 E não falou Absalão com Amnom, nem mal nem bem; porque Absalão odiava Amnom, por ter humilhado Tamar, sua irmã.
+13:23 E aconteceu, ao fim de dois anos de dias, que Absalão tinha tosquiadores em Baal-Hazor, que [está] junto a Efraim; e convidou Absalão todos os filhos do rei.
+13:24 E veio Absalão ao rei e disse: Eis, por favor, que o teu servo tem tosquiadores; vá, por favor, o rei e os seus servos com o teu servo.
+13:25 E disse o rei a Absalão: Não, meu filho, não vamos, por favor, todos nós, para não pesarmos sobre ti. E insistiu com ele, e não quis ir, e abençoou-o.
+13:26 E disse Absalão: Se não, vá, por favor, conosco Amnom, meu irmão. E disse-lhe o rei: Por que irá contigo?
+13:27 E insistiu com ele Absalão, e enviou com ele Amnom e todos os filhos do rei.
+13:28 E ordenou Absalão aos seus moços, dizendo: Vede, por favor: quando estiver alegre o coração de Amnom com o vinho, e eu vos disser: Feri a Amnom, então matai-o; não temais. Acaso não sou eu que vos ordenei? Sede fortes e sede filhos de força.
+13:29 E fizeram os moços de Absalão a Amnom como ordenara Absalão. E levantaram-se todos os filhos do rei, e montaram cada um na sua mula, e fugiram.
+13:30 E aconteceu que, estando eles no caminho, a notícia chegou a Davi, dizendo: Absalão feriu todos os filhos do rei, e não sobrou deles um [só].
+13:31 E levantou-se o rei, e rasgou as suas vestes, e deitou-se por terra; e todos os seus servos [estavam] de pé, com as vestes rasgadas.
+13:32 E respondeu Jonadabe, filho de Simeia, irmão de Davi, e disse: Não diga o meu senhor que mataram todos os moços, os filhos do rei, porque só Amnom morreu; porque pela boca de Absalão estava isso posto, desde o dia em que humilhou Tamar, sua irmã.
+13:33 E agora, não ponha o meu senhor, o rei, no seu coração a palavra, dizendo: Todos os filhos do rei morreram; mas somente Amnom morreu.
+13:34 E fugiu Absalão. E levantou o moço que vigiava os seus olhos, e viu, e eis que muito povo vinha pelo caminho atrás dele, do lado do monte.
+13:35 E disse Jonadabe ao rei: Eis que os filhos do rei vêm; conforme a palavra do teu servo, assim foi.
+13:36 E aconteceu que, acabando ele de falar, eis que os filhos do rei chegaram, e levantaram a sua voz e choraram; e também o rei e todos os seus servos choraram com um choro muito grande.
+13:37 E Absalão fugiu e foi a Talmai, filho de Amiúde, rei de Gesur. E [Davi] pranteava por seu filho todos os dias.
+13:38 E Absalão fugiu, e foi a Gesur, e esteve ali três anos.
+13:39 E [a alma d]o rei Davi ansiava por sair a Absalão, porque se consolara de Amnom, que morrera.
+
+14:1 E soube Joabe, filho de Zeruia, que o coração do rei [estava] em Absalão.
+14:2 E enviou Joabe a Tecoa, e tomou de lá uma mulher sábia, e disse-lhe: Finge, por favor, que estás de luto, e veste, por favor, vestes de luto, e não te unjas com azeite, e sê como uma mulher que há muitos dias pranteia por um morto.
+14:3 E entrarás ao rei e lhe falarás conforme esta palavra. E pôs Joabe as palavras na sua boca.
+14:4 E falou a mulher tecoíta ao rei, e caiu sobre o seu rosto por terra, e prostrou-se, e disse: Salva, ó rei!
+14:5 E disse-lhe o rei: Que tens? E disse: Na verdade, mulher viúva [sou] eu, e morreu o meu marido.
+14:6 E a tua serva [tinha] dois filhos, e brigaram os dois no campo, e não [havia] quem os separasse; e feriu um ao outro e o matou.
+14:7 E eis que se levantou toda a família contra a tua serva, e disseram: Entrega o que feriu o seu irmão, para que o matemos pela alma de seu irmão, a quem matou, e destruamos também o herdeiro. E apagarão a minha brasa que restou, para não deixar a meu marido nome nem resto sobre a face do solo.
+14:8 E disse o rei à mulher: Vai para a tua casa, e eu darei ordens a teu respeito.
+14:9 E disse a mulher tecoíta ao rei: Sobre mim, meu senhor, ó rei, [esteja] a iniquidade, e sobre a casa de meu pai; e o rei e o seu trono [sejam] inocentes.
+14:10 E disse o rei: Quem falar contra ti, trá-lo a mim, e não tornará mais a tocar-te.
+14:11 E disse: Lembre-se, por favor, o rei de YHWH, teu Deus, para que o vingador do sangue não multiplique a destruição, e não destruam o meu filho. E disse: Vive YHWH, que não cairá por terra [um só] dos cabelos de teu filho.
+14:12 E disse a mulher: Fale, por favor, a tua serva uma palavra ao meu senhor, o rei. E disse: Fala.
+14:13 E disse a mulher: E por que pensaste tal coisa contra o povo de Deus? Pois, falando o rei esta palavra, [fica] como culpado, não fazendo o rei voltar o seu banido.
+14:14 Porque morrendo morreremos, e [somos] como águas derramadas por terra, que não se recolhem; e Deus não tira a alma, e pensa pensamentos para que não fique banido dele o banido.
+14:15 E agora, [a razão por] que vim falar ao rei, meu senhor, esta palavra [é] que o povo me atemorizou; e disse a tua serva: Falarei, por favor, ao rei; talvez faça o rei a palavra da sua escrava.
+14:16 Porque o rei ouvirá, para livrar a sua escrava da palma do homem que [quer] destruir a mim e a meu filho juntamente da herança de Deus.
+14:17 E disse a tua serva: Seja, por favor, a palavra do meu senhor, o rei, para descanso; porque como o anjo de Deus, assim [é] o meu senhor, o rei, para ouvir o bem e o mal. E YHWH, teu Deus, seja contigo.
+14:18 E respondeu o rei e disse à mulher: Não me encubras, por favor, coisa alguma do que eu te perguntar. E disse a mulher: Fale, por favor, o meu senhor, o rei.
+14:19 E disse o rei: Acaso [está] contigo a mão de Joabe em tudo isto? E respondeu a mulher e disse: Vive a tua alma, meu senhor, ó rei, que não há [como] ir à direita nem à esquerda de tudo o que falou o meu senhor, o rei. Porque o teu servo Joabe, ele me ordenou, e ele pôs na boca da tua serva todas estas palavras.
+14:20 A fim de mudar a face da coisa fez o teu servo Joabe isto; e o meu senhor [é] sábio, como a sabedoria de um anjo de Deus, para saber tudo o que [há] na terra.
+14:21 E disse o rei a Joabe: Eis, por favor, que faço isto; e vai, faze voltar o moço Absalão.
+14:22 E caiu Joabe sobre o seu rosto por terra, e prostrou-se, e abençoou o rei; e disse Joabe: Hoje soube o teu servo que achei graça aos teus olhos, meu senhor, ó rei, porque fez o rei a palavra do teu servo.
+14:23 E levantou-se Joabe, e foi a Gesur, e trouxe Absalão a Jerusalém.
+14:24 E disse o rei: Volte para a sua casa, e a minha face não verá. E voltou Absalão para a sua casa, e a face do rei não viu.
+14:25 E não havia em todo o Israel homem formoso como Absalão, para se louvar tanto; desde a planta do seu pé até ao alto da sua cabeça não havia nele defeito.
+14:26 E, quando rapava a sua cabeça (e era ao fim de cada ano que a rapava, porque lhe pesava, e a rapava), pesava o cabelo da sua cabeça: duzentos siclos pelo peso do rei.
+14:27 E nasceram a Absalão três filhos e uma filha, e o seu nome [era] Tamar; ela era mulher formosa de aparência.
+14:28 E habitou Absalão em Jerusalém dois anos de dias, e a face do rei não viu.
+14:29 E enviou Absalão a Joabe, para enviá-lo ao rei, e não quis vir a ele; e enviou ainda segunda vez, e não quis vir.
+14:30 E disse aos seus servos: Vede, o campo de Joabe [está] ao lado do meu, e ele tem ali cevada; ide e ponde-lhe fogo. E os servos de Absalão puseram fogo ao campo.
+14:31 E levantou-se Joabe, e veio a Absalão, à casa, e disse-lhe: Por que puseram os teus servos fogo ao campo que [é] meu?
+14:32 E disse Absalão a Joabe: Eis que enviei a ti, dizendo: Vem aqui, e te enviarei ao rei, para dizer: Para que vim de Gesur? Melhor me [fora] estar ainda lá. E agora, veja eu a face do rei; e, se há em mim iniquidade, mate-me.
+14:33 E veio Joabe ao rei e contou-lho; e chamou Absalão, e veio ao rei, e prostrou-se a ele sobre o seu rosto por terra, diante do rei; e beijou o rei a Absalão.
+
+15:1 E aconteceu, depois disso, que Absalão fez para si um carro e cavalos, e cinquenta homens que corriam diante dele.
+15:2 E madrugava Absalão e punha-se de pé ao lado do caminho da porta; e acontecia que, a todo homem que tinha uma contenda para vir ao rei a juízo, Absalão o chamava a si e dizia: De que cidade [és] tu? E dizia: De uma das tribos de Israel [é] o teu servo.
+15:3 E dizia-lhe Absalão: Vê, as tuas palavras [são] boas e retas, e não tens quem [te] ouça da parte do rei.
+15:4 E dizia Absalão: Quem me dera ser posto por juiz na terra! E a mim viria todo homem que tivesse contenda e causa, e eu lhe faria justiça.
+15:5 E acontecia que, aproximando-se alguém para prostrar-se a ele, estendia a sua mão, e o segurava, e o beijava.
+15:6 E fazia Absalão desta maneira a todo o Israel que vinha ao rei a juízo; e furtava Absalão o coração dos homens de Israel.
+15:7 E aconteceu, ao fim de quarenta anos, que disse Absalão ao rei: Irei, por favor, e pagarei o meu voto, que votei a YHWH, em Hebrom.
+15:8 Porque um voto votou o teu servo, habitando eu em Gesur, em Arã, dizendo: Se, fazendo voltar, YHWH me fizer voltar a Jerusalém, então servirei a YHWH.
+15:9 E disse-lhe o rei: Vai em paz. E levantou-se e foi a Hebrom.
+15:10 E enviou Absalão espiões por todas as tribos de Israel, dizendo: Quando ouvirdes o som do shofar, direis: Reina Absalão em Hebrom.
+15:11 E com Absalão foram duzentos homens de Jerusalém, convidados; e iam na sua inocência, e não sabiam coisa alguma.
+15:12 E enviou Absalão [a buscar] Aitofel, o gilonita, conselheiro de Davi, da sua cidade, de Gilo, enquanto sacrificava os sacrifícios; e a conspiração era forte, e o povo ia aumentando com Absalão.
+15:13 E veio o que contava a Davi, dizendo: O coração dos homens de Israel está atrás de Absalão.
+15:14 E disse Davi a todos os seus servos que [estavam] com ele em Jerusalém: Levantai-vos e fujamos, porque não haverá para nós escape da face de Absalão. Apressai-vos a ir, para que não se apresse ele, e nos alcance, e lance sobre nós o mal, e fira a cidade à boca da espada.
+15:15 E disseram os servos do rei ao rei: Conforme tudo o que escolher o meu senhor, o rei, eis os teus servos.
+15:16 E saiu o rei, e toda a sua casa a seus pés; e deixou o rei dez mulheres concubinas para guardar a casa.
+15:17 E saiu o rei, e todo o povo a seus pés; e pararam na Casa Distante.
+15:18 E todos os seus servos passavam ao seu lado; e todo o quereteu, e todo o peleteu, e todos os geteus, seiscentos homens que tinham vindo a seus pés desde Gate, passavam diante do rei.
+15:19 E disse o rei a Itai, o geteu: Por que irás também tu conosco? Volta e fica com o rei, porque estrangeiro [és] tu, e também exilado [és] tu do teu lugar.
+15:20 Ontem [foi] a tua vinda, e hoje te farei vaguear conosco, indo? E eu vou para onde vou. Volta e faze voltar os teus irmãos contigo; bondade e verdade [sejam contigo].
+15:21 E respondeu Itai ao rei e disse: Vive YHWH, e vive o meu senhor, o rei, que no lugar em que estiver o meu senhor, o rei, seja para morte, seja para vida, ali estará o teu servo.
+15:22 E disse Davi a Itai: Vai e passa. E passou Itai, o geteu, e todos os seus homens, e todas as crianças que [estavam] com ele.
+15:23 E toda a terra chorava em alta voz, e todo o povo passava; e o rei passava o ribeiro de Cedrom, e todo o povo passava em direção ao caminho do deserto.
+15:24 E eis que também Zadoque [estava ali], e todos os levitas com ele, levando a arca da aliança de Deus; e puseram a arca de Deus, e subiu Abiatar, até que todo o povo acabou de passar da cidade.
+15:25 E disse o rei a Zadoque: Faze voltar a arca de Deus à cidade. Se eu achar graça aos olhos de YHWH, ele me fará voltar e me fará vê-la, a ela e à sua morada.
+15:26 E, se disser assim: Não me agrado de ti, eis-me aqui; faça de mim como [for] bom aos seus olhos.
+15:27 E disse o rei a Zadoque, o sacerdote: Acaso [és] tu vidente? Volta à cidade em paz, e Aimaás, teu filho, e Jônatas, filho de Abiatar, vossos dois filhos convosco.
+15:28 Vede, eu me demorarei nas planícies do deserto, até que venha palavra de vós para me avisar.
+15:29 E fizeram voltar Zadoque e Abiatar a arca de Deus a Jerusalém, e ficaram ali.
+15:30 E Davi subia pela subida das Oliveiras, subindo e chorando, e com a cabeça coberta, e ele ia descalço; e todo o povo que [estava] com ele cobriu cada um a sua cabeça, e subiam, subindo e chorando.
+15:31 E a Davi contaram, dizendo: Aitofel [está] entre os conspiradores com Absalão. E disse Davi: Torna louco, por favor, o conselho de Aitofel, ó YHWH.
+15:32 E aconteceu que, chegando Davi ao cume, onde se prostrava a Deus, eis que ao seu encontro [veio] Husai, o arquita, com a sua túnica rasgada e solo sobre a sua cabeça.
+15:33 E disse-lhe Davi: Se passares comigo, ser-me-ás por carga.
+15:34 E, se voltares à cidade e disseres a Absalão: Teu servo, ó rei, eu serei; servo de teu pai [fui] eu então, e agora eu [sou] teu servo; então desfarás para mim o conselho de Aitofel.
+15:35 E não [estão] ali contigo Zadoque e Abiatar, os sacerdotes? E será que toda coisa que ouvires da casa do rei contarás a Zadoque e a Abiatar, os sacerdotes.
+15:36 Eis que ali [estão] com eles os seus dois filhos, Aimaás, de Zadoque, e Jônatas, de Abiatar; e pela mão deles enviareis a mim toda coisa que ouvirdes.
+15:37 E veio Husai, amigo de Davi, à cidade; e Absalão entrava em Jerusalém.
+
+16:1 E Davi tinha passado um pouco do cume, e eis que Ziba, moço de Mefibosete, [veio] ao seu encontro, e um par de jumentos albardados, e sobre eles duzentos pães, e cem [bolos de] passas, e cem frutas de verão, e um odre de vinho.
+16:2 E disse o rei a Ziba: Para que [são] estes para ti? E disse Ziba: Os jumentos [são] para a casa do rei montar, e o pão e as frutas de verão para os moços comerem, e o vinho para beber o cansado no deserto.
+16:3 E disse o rei: E onde [está] o filho do teu senhor? E disse Ziba ao rei: Eis que ficou em Jerusalém, porque disse: Hoje a casa de Israel me restituirá o reino de meu pai.
+16:4 E disse o rei a Ziba: Eis que [é] teu tudo o que [era] de Mefibosete. E disse Ziba: Prostro-me; ache eu graça aos teus olhos, meu senhor, ó rei.
+16:5 E chegou o rei Davi a Baurim, e eis que dali saía um homem da família da casa de Saul, e o seu nome [era] Simei, filho de Gera; saía, saindo e amaldiçoando.
+16:6 E apedrejava com pedras a Davi e a todos os servos do rei Davi; e todo o povo e todos os valentes [estavam] à sua direita e à sua esquerda.
+16:7 E assim dizia Simei, amaldiçoando-o: Sai, sai, homem de sangue e homem de vileza!
+16:8 Fez voltar sobre ti YHWH todo o sangue da casa de Saul, em cujo lugar reinaste; e deu YHWH o reino na mão de Absalão, teu filho; e eis-te na tua desgraça, porque homem de sangue [és] tu.
+16:9 E disse Abisai, filho de Zeruia, ao rei: Por que amaldiçoaria este cão morto ao meu senhor, o rei? Passarei, por favor, e lhe tirarei a cabeça.
+16:10 E disse o rei: Que [há] entre mim e vós, filhos de Zeruia? Assim amaldiçoe, porque YHWH lhe disse: Amaldiçoa a Davi; e quem dirá: Por que fizeste assim?
+16:11 E disse Davi a Abisai e a todos os seus servos: Eis que meu filho, que saiu das minhas entranhas, busca a minha alma; quanto mais agora este benjamita! Deixai-o, e amaldiçoe, porque YHWH lhe disse.
+16:12 Talvez veja YHWH com o meu olho, e me restitua YHWH o bem em lugar da sua maldição neste dia.
+16:13 E ia Davi e os seus homens pelo caminho; e Simei ia pelo flanco do monte, defronte dele, andando, e amaldiçoava, e apedrejava com pedras defronte dele, e levantava pó.
+16:14 E chegou o rei, e todo o povo que [estava] com ele, cansados; e ali tomou fôlego.
+16:15 E Absalão e todo o povo, os homens de Israel, vieram a Jerusalém, e Aitofel com ele.
+16:16 E aconteceu que, quando veio Husai, o arquita, amigo de Davi, a Absalão, disse Husai a Absalão: Viva o rei! Viva o rei!
+16:17 E disse Absalão a Husai: [É] esta a tua bondade para com o teu amigo? Por que não foste com o teu amigo?
+16:18 E disse Husai a Absalão: Não, mas a quem YHWH escolheu, e este povo, e todos os homens de Israel, dele serei e com ele ficarei.
+16:19 E, em segundo lugar, a quem serviria eu? Acaso não diante de seu filho? Como servi diante de teu pai, assim serei diante de ti.
+16:20 E disse Absalão a Aitofel: Dai o vosso conselho sobre o que faremos.
+16:21 E disse Aitofel a Absalão: Entra às concubinas de teu pai, que ele deixou para guardar a casa; e ouvirá todo o Israel que te tornaste odioso a teu pai, e fortalecer-se-ão as mãos de todos os que [estão] contigo.
+16:22 E estenderam para Absalão a tenda sobre o terraço, e entrou Absalão às concubinas de seu pai aos olhos de todo o Israel.
+16:23 E o conselho de Aitofel, que aconselhava naqueles dias, [era] como quando se consulta a palavra de Deus; assim [era] todo conselho de Aitofel, tanto para Davi como para Absalão.
+
+17:1 E disse Aitofel a Absalão: Escolherei, por favor, doze mil homens, e me levantarei, e perseguirei atrás de Davi esta noite.
+17:2 E virei sobre ele, estando ele cansado e frouxo de mãos, e o aterrorizarei, e fugirá todo o povo que [está] com ele; e ferirei somente o rei.
+17:3 E farei voltar todo o povo a ti. Como o voltar de todos [é] o homem que tu buscas; todo o povo terá paz.
+17:4 E foi reta a palavra aos olhos de Absalão e aos olhos de todos os anciãos de Israel.
+17:5 E disse Absalão: Chama, por favor, também Husai, o arquita, e ouçamos o que [há] na sua boca, também dele.
+17:6 E veio Husai a Absalão, e falou-lhe Absalão, dizendo: Desta maneira falou Aitofel; faremos a sua palavra? Se não, fala tu.
+17:7 E disse Husai a Absalão: Não [é] bom o conselho que aconselhou Aitofel desta vez.
+17:8 E disse Husai: Tu conheces teu pai e os seus homens, que valentes [são] eles, e amargos de alma [são] eles, como um urso privado dos filhotes no campo; e teu pai [é] homem de guerra, e não passará a noite com o povo.
+17:9 Eis que agora ele [está] escondido numa das covas ou num dos lugares; e acontecerá que, caindo [alguns] deles no começo, ouvirá quem ouvir e dirá: Houve matança no povo que segue a Absalão.
+17:10 E também ele, filho de força, cujo coração [é] como o coração do leão, derretendo se derreterá; porque sabe todo o Israel que teu pai [é] valente, e filhos de força os que [estão] com ele.
+17:11 Porque eu aconselho: reunindo se reúna a ti todo o Israel, desde Dã até Berseba, em multidão como a areia que [está] junto ao mar; e a tua face irá à batalha.
+17:12 E viremos a ele num dos lugares onde se achar, e desceremos sobre ele como cai o orvalho sobre o solo; e não sobrará dele e de todos os homens que [estão] com ele nem um [só].
+17:13 E, se a uma cidade se recolher, todo o Israel levará cordas àquela cidade, e a arrastaremos até ao ribeiro, até que não se ache ali nem uma pedrinha.
+17:14 E disse Absalão, e todos os homens de Israel: Melhor [é] o conselho de Husai, o arquita, do que o conselho de Aitofel. E YHWH tinha ordenado desfazer o bom conselho de Aitofel, para que YHWH trouxesse sobre Absalão o mal.
+17:15 E disse Husai a Zadoque e a Abiatar, os sacerdotes: Assim e assim aconselhou Aitofel a Absalão e aos anciãos de Israel; e assim e assim aconselhei eu.
+17:16 E agora, enviai depressa e contai a Davi, dizendo: Não passes a noite nas planícies do deserto, e também passando passarás, para que não seja tragado o rei e todo o povo que [está] com ele.
+17:17 E Jônatas e Aimaás estavam de pé em En-Rogel; e ia a serva e lhes contava, e eles iam e contavam ao rei Davi, porque não podiam ser vistos entrando na cidade.
+17:18 E viu-os um moço e contou-o a Absalão; e foram ambos depressa e entraram na casa de um homem em Baurim, e ele [tinha] um poço no seu pátio, e desceram ali.
+17:19 E tomou a mulher e estendeu a cobertura sobre a boca do poço, e espalhou sobre ela grãos pilados; e nada se soube.
+17:20 E vieram os servos de Absalão à mulher, à casa, e disseram: Onde [estão] Aimaás e Jônatas? E disse-lhes a mulher: Passaram o arroio de água. E buscaram, e não acharam, e voltaram a Jerusalém.
+17:21 E aconteceu, depois que se foram, que subiram do poço, e foram, e contaram ao rei Davi; e disseram a Davi: Levantai-vos e passai depressa as águas, porque assim aconselhou contra vós Aitofel.
+17:22 E levantou-se Davi, e todo o povo que [estava] com ele, e passaram o Jordão; até à luz da manhã, nem um faltou que não passasse o Jordão.
+17:23 E Aitofel viu que não se fizera o seu conselho, e albardou o jumento, e levantou-se, e foi à sua casa, à sua cidade; e deu ordens à sua casa, e enforcou-se, e morreu; e foi sepultado na sepultura de seu pai.
+17:24 E Davi veio a Maanaim, e Absalão passou o Jordão, ele e todos os homens de Israel com ele.
+17:25 E a Amasa pôs Absalão em lugar de Joabe sobre o exército. E Amasa [era] filho de um homem cujo nome [era] Itra, o israelita, que entrara a Abigail, filha de Naás, irmã de Zeruia, mãe de Joabe.
+17:26 E acampou Israel, e Absalão, na terra de Gileade.
+17:27 E aconteceu que, vindo Davi a Maanaim, Sobi, filho de Naás, de Rabá dos filhos de Amom, e Maquir, filho de Amiel, de Lo-Debar, e Barzilai, o gileadita, de Rogelim,
+17:28 camas, e bacias, e vasos de oleiro, e trigo, e cevada, e farinha, e grão torrado, e favas, e lentilhas, e grão torrado,
+17:29 e mel, e coalhada, e ovelhas, e queijos de vaca trouxeram a Davi e ao povo que [estava] com ele, para comerem; porque disseram: O povo [está] faminto, e cansado, e sedento no deserto.
+
+18:1 E passou Davi em revista o povo que [estava] com ele, e pôs sobre eles chefes de mil e chefes de cem.
+18:2 E enviou Davi o povo: a terça parte na mão de Joabe, e a terça parte na mão de Abisai, filho de Zeruia, irmão de Joabe, e a terça parte na mão de Itai, o geteu. E disse o rei ao povo: Saindo sairei também eu convosco.
+18:3 E disse o povo: Não sairás, porque, se fugindo fugirmos, não porão em nós o coração; e, se morrer a metade de nós, não porão em nós o coração; porque agora [tu vales] como dez mil de nós. E agora, melhor [é] que nos sejas, desde a cidade, para socorrer.
+18:4 E disse-lhes o rei: O que for bom aos vossos olhos farei. E pôs-se o rei ao lado da porta, e todo o povo saiu por centenas e por milhares.
+18:5 E ordenou o rei a Joabe, e a Abisai, e a Itai, dizendo: [Tratai] brandamente, por mim, o moço, Absalão. E todo o povo ouviu quando o rei ordenou a todos os chefes acerca de Absalão.
+18:6 E saiu o povo ao campo, ao encontro de Israel; e foi a batalha no bosque de Efraim.
+18:7 E foi ferido ali o povo de Israel diante dos servos de Davi; e foi ali a matança grande naquele dia, vinte mil.
+18:8 E foi ali a batalha espalhada sobre a face de toda a terra; e multiplicou o bosque o devorar no povo, mais do que devorou a espada naquele dia.
+18:9 E encontrou-se Absalão diante dos servos de Davi; e Absalão montava uma mula, e entrou a mula debaixo da ramagem do grande terebinto, e prendeu-se a sua cabeça no terebinto, e ficou posto entre os céus e a terra, e a mula que [estava] debaixo dele passou adiante.
+18:10 E viu-o um homem e contou a Joabe, e disse: Eis que vi Absalão pendurado num terebinto.
+18:11 E disse Joabe ao homem que lhe contava: E eis que o viste! E por que não o feriste ali, [lançando-o] por terra? E a mim cabia dar-te dez [siclos de] prata e um cinto.
+18:12 E disse o homem a Joabe: Ainda que eu pesasse sobre as minhas palmas mil [siclos de] prata, não estenderia a minha mão contra o filho do rei; porque aos nossos ouvidos ordenou o rei a ti, e a Abisai, e a Itai, dizendo: Guardai, quem quer que seja, o moço, Absalão.
+18:13 Ou, se eu tivesse agido contra a minha alma com falsidade (e nenhuma coisa se encobre ao rei), tu te porias à parte.
+18:14 E disse Joabe: Não assim esperarei diante de ti. E tomou três dardos na sua palma e cravou-os no coração de Absalão, estando ele ainda vivo no meio do terebinto.
+18:15 E rodearam-no dez moços, que levavam as armas de Joabe, e feriram Absalão e mataram-no.
+18:16 E tocou Joabe o shofar, e voltou o povo de perseguir atrás de Israel, porque Joabe deteve o povo.
+18:17 E tomaram Absalão, e lançaram-no no bosque, numa grande cova, e levantaram sobre ele um montão de pedras muito grande. E todo o Israel fugiu, cada um para as suas tendas.
+18:18 E Absalão tinha tomado e levantado para si, em sua vida, a coluna que [está] no vale do Rei, porque disse: Não tenho filho para fazer lembrar o meu nome. E chamou a coluna pelo seu nome, e chama-se Mão de Absalão até este dia.
+18:19 E Aimaás, filho de Zadoque, disse: Correrei, por favor, e levarei ao rei a boa notícia de que YHWH lhe fez justiça [livrando-o] da mão dos seus inimigos.
+18:20 E disse-lhe Joabe: Não [serás] tu homem de boa notícia neste dia; e levarás a notícia noutro dia, e neste dia não levarás boa notícia, porque morreu o filho do rei.
+18:21 E disse Joabe ao cuxita: Vai, conta ao rei o que viste. E prostrou-se o cuxita a Joabe e correu.
+18:22 E tornou ainda Aimaás, filho de Zadoque, a dizer a Joabe: Seja o que for, correrei, por favor, também eu atrás do cuxita. E disse Joabe: Por que correrias tu, meu filho, se não há para ti boa notícia que valha?
+18:23 Seja o que for, correrei. E disse-lhe: Corre. E correu Aimaás pelo caminho da planície e passou adiante do cuxita.
+18:24 E Davi [estava] sentado entre as duas portas; e foi o vigia ao terraço da porta, ao muro, e levantou os seus olhos, e viu, e eis que um homem corria só.
+18:25 E chamou o vigia e contou ao rei; e disse o rei: Se [vem] só, boa notícia [há] na sua boca. E ele vinha andando e aproximando-se.
+18:26 E viu o vigia outro homem que corria; e chamou o vigia ao porteiro e disse: Eis que um homem corre só. E disse o rei: Também este traz boa notícia.
+18:27 E disse o vigia: Eu vejo a corrida do primeiro como a corrida de Aimaás, filho de Zadoque. E disse o rei: Homem bom [é] este, e com boa notícia vem.
+18:28 E chamou Aimaás e disse ao rei: Paz! E prostrou-se ao rei sobre o seu rosto por terra, e disse: Bendito [seja] YHWH, teu Deus, que entregou os homens que levantaram a sua mão contra o meu senhor, o rei.
+18:29 E disse o rei: [Há] paz para o moço, Absalão? E disse Aimaás: Vi o grande tumulto quando Joabe enviava o servo do rei e o teu servo, e não soube o que [era].
+18:30 E disse o rei: Volta-te, põe-te aqui. E voltou-se e ficou de pé.
+18:31 E eis que o cuxita chegou; e disse o cuxita: Receba a boa notícia o meu senhor, o rei, porque YHWH te fez justiça hoje [livrando-te] da mão de todos os que se levantaram contra ti.
+18:32 E disse o rei ao cuxita: [Há] paz para o moço, Absalão? E disse o cuxita: Sejam como o moço os inimigos do meu senhor, o rei, e todos os que se levantaram contra ti para o mal.
+
+19:1 E estremeceu o rei, e subiu ao aposento de cima da porta, e chorou; e assim dizia no seu andar: Meu filho Absalão, meu filho, meu filho Absalão! Quem me dera ter morrido eu em teu lugar! Absalão, meu filho, meu filho!
+19:2 E contaram a Joabe: Eis que o rei chora e pranteia por Absalão.
+19:3 E tornou-se a salvação, naquele dia, em pranto para todo o povo, porque ouviu o povo naquele dia dizer: Entristecido está o rei por seu filho.
+19:4 E entrou o povo às furtadelas naquele dia na cidade, como entra às furtadelas o povo envergonhado quando foge na batalha.
+19:5 E o rei cobriu a sua face, e clamou o rei em alta voz: Meu filho Absalão! Absalão, meu filho, meu filho!
+19:6 E veio Joabe ao rei, à casa, e disse: Envergonhaste hoje a face de todos os teus servos, que hoje livraram a tua alma, e a alma de teus filhos e de tuas filhas, e a alma de tuas mulheres, e a alma de tuas concubinas,
+19:7 amando os que te odeiam e odiando os que te amam; porque declaraste hoje que não [são nada] para ti chefes e servos; porque sei hoje que, se Absalão vivesse e todos nós hoje estivéssemos mortos, então seria reto aos teus olhos.
+19:8 E agora, levanta-te, sai e fala ao coração dos teus servos; porque por YHWH juro que, se não saíres, nem um homem pernoitará contigo esta noite; e pior te será isto do que todo o mal que veio sobre ti desde a tua mocidade até agora.
+19:9 E levantou-se o rei e assentou-se na porta; e a todo o povo contaram, dizendo: Eis que o rei está sentado na porta. E veio todo o povo diante do rei. E Israel tinha fugido, cada um para as suas tendas.
+19:10 E aconteceu que todo o povo contendia, em todas as tribos de Israel, dizendo: O rei nos livrou da palma dos nossos inimigos, e ele nos salvou da palma dos filisteus; e agora fugiu da terra por causa de Absalão.
+19:11 E Absalão, a quem ungimos sobre nós, morreu na batalha. E agora, por que vos calais quanto a fazer voltar o rei?
+19:12 E o rei Davi enviou [recado] a Zadoque e a Abiatar, os sacerdotes, dizendo: Falai aos anciãos de Judá, dizendo: Por que seríeis os últimos a fazer voltar o rei à sua casa? E a palavra de todo o Israel chegou ao rei, à sua casa.
+19:13 Meus irmãos [sois] vós, meu osso e minha carne [sois] vós; e por que seríeis os últimos a fazer voltar o rei?
+19:14 E a Amasa direis: Acaso não [és] tu meu osso e minha carne? Assim me faça Deus, e assim acrescente, se não fores chefe do exército diante de mim, todos os dias, em lugar de Joabe.
+19:15 E inclinou o coração de todos os homens de Judá, como de um só homem; e enviaram [recado] ao rei: Volta tu e todos os teus servos.
+19:16 E voltou o rei e chegou até ao Jordão; e Judá veio a Gilgal, para ir ao encontro do rei, para fazer o rei passar o Jordão.
+19:17 E apressou-se Simei, filho de Gera, o benjamita, que [era] de Baurim, e desceu com os homens de Judá ao encontro do rei Davi.
+19:18 E mil homens de Benjamim [estavam] com ele, e Ziba, moço da casa de Saul, e os seus quinze filhos e os seus vinte servos com ele; e precipitaram-se ao Jordão diante do rei.
+19:19 E passou a barca para fazer passar a casa do rei e para fazer o que [fosse] bom aos seus olhos. E Simei, filho de Gera, caiu diante do rei, passando ele o Jordão.
+19:20 E disse ao rei: Não me impute o meu senhor iniquidade, e não te lembres do que perversamente fez o teu servo no dia em que saiu o meu senhor, o rei, de Jerusalém, para que o rei o ponha no seu coração.
+19:21 Porque sabe o teu servo que eu pequei; e eis que vim hoje, o primeiro de toda a casa de José, para descer ao encontro do meu senhor, o rei.
+19:22 E respondeu Abisai, filho de Zeruia, e disse: Porventura por isto não será morto Simei, porque amaldiçoou o ungido de YHWH?
+19:23 E disse Davi: Que [há] entre mim e vós, filhos de Zeruia, para que me sejais hoje adversários? Hoje seria morto um homem em Israel? Porque acaso não sei que hoje eu [sou] rei sobre Israel?
+19:24 E disse o rei a Simei: Não morrerás. E jurou-lhe o rei.
+19:25 E Mefibosete, filho de Saul, desceu ao encontro do rei; e não tinha tratado os seus pés, nem tratado o seu bigode, e não lavara as suas vestes, desde o dia em que o rei partiu até ao dia em que veio em paz.
+19:26 E aconteceu que, vindo ele a Jerusalém ao encontro do rei, disse-lhe o rei: Por que não foste comigo, Mefibosete?
+19:27 E disse: Meu senhor, ó rei, o meu servo me enganou; porque disse o teu servo: Albardarei para mim o jumento, e montarei sobre ele, e irei com o rei, porque coxo [é] o teu servo.
+19:28 E ele difamou o teu servo ao meu senhor, o rei; e o meu senhor, o rei, [é] como um anjo de Deus; faze, pois, o que [for] bom aos teus olhos.
+19:29 Porque toda a casa de meu pai não era senão homens de morte para o meu senhor, o rei; e puseste o teu servo entre os que comem à tua mesa. E que justiça tenho eu ainda, para clamar ainda ao rei?
+19:30 E disse-lhe o rei: Por que falas ainda as tuas palavras? Digo: Tu e Ziba repartireis o campo.
+19:31 E disse Mefibosete ao rei: Tome ele até tudo, depois que veio o meu senhor, o rei, em paz à sua casa.
+19:32 E Barzilai, o gileadita, desceu de Rogelim, e passou o Jordão com o rei, para o despedir [n]o Jordão.
+19:33 E Barzilai [era] muito velho, de oitenta anos; e ele sustentara o rei na sua estada em Maanaim, porque homem muito grande [era] ele.
+19:34 E disse o rei a Barzilai: Passa tu comigo, e te sustentarei junto a mim em Jerusalém.
+19:35 E disse Barzilai ao rei: Quantos [são] os dias dos anos da minha vida, para que suba com o rei a Jerusalém?
+19:36 De oitenta anos [sou] eu hoje. Acaso discernirei entre o bom e o mau? Acaso saboreará o teu servo o que comer e o que beber? Acaso ouvirei ainda a voz de cantores e cantoras? E por que seria o teu servo ainda uma carga para o meu senhor, o rei?
+19:37 Um pouco passará o teu servo o Jordão com o rei; e por que me recompensaria o rei com esta recompensa?
+19:38 Volte, por favor, o teu servo, e morrerei na minha cidade, junto à sepultura de meu pai e de minha mãe. E eis o teu servo Quimã; passe ele com o meu senhor, o rei, e faze-lhe o que [for] bom aos teus olhos.
+19:39 E disse o rei: Comigo passará Quimã, e eu lhe farei o que [for] bom aos teus olhos; e tudo o que escolheres [pedir] de mim, te farei.
+19:40 E passou todo o povo o Jordão, e o rei passou; e beijou o rei a Barzilai, e o abençoou; e voltou ele ao seu lugar.
+19:41 E passou o rei a Gilgal, e Quimã passou com ele; e todo o povo de Judá fez passar o rei, e também a metade do povo de Israel.
+19:42 E eis que todos os homens de Israel vinham ao rei, e disseram ao rei: Por que te furtaram nossos irmãos, os homens de Judá, e fizeram passar o Jordão ao rei e à sua casa, e todos os homens de Davi com ele?
+19:43 E responderam todos os homens de Judá aos homens de Israel: Porque o rei [é] chegado a mim; e por que te iraste por causa disto? Acaso comendo comemos [algo] do rei? Acaso alguma dádiva nos foi dada?
+19:44 E responderam os homens de Israel aos homens de Judá e disseram: Dez partes tenho eu no rei, e também em Davi eu [tenho] mais do que tu; e por que me desprezaste? E não foi a minha palavra a primeira, para fazer voltar o meu rei? E foi mais dura a palavra dos homens de Judá do que a palavra dos homens de Israel.
+
+20:1 E ali se achava um homem de vileza, e o seu nome [era] Seba, filho de Bicri, homem benjamita; e tocou o shofar e disse: Não [há] para nós parte em Davi, nem [há] para nós herança no filho de Jessé. Cada um para as suas tendas, ó Israel!
+20:2 E subiram todos os homens de Israel de após Davi, atrás de Seba, filho de Bicri; e os homens de Judá apegaram-se ao seu rei, desde o Jordão até Jerusalém.
+20:3 E veio Davi à sua casa, em Jerusalém; e tomou o rei as dez mulheres concubinas que deixara para guardar a casa, e as pôs numa casa de guarda, e as sustentava, e a elas não entrou; e estiveram encerradas até ao dia da sua morte, em viuvez de [marido] vivo.
+20:4 E disse o rei a Amasa: Convoca-me os homens de Judá em três dias, e tu apresenta-te aqui.
+20:5 E foi Amasa convocar Judá; e demorou-se além do tempo marcado que lhe marcara.
+20:6 E disse Davi a Abisai: Agora nos fará mais mal Seba, filho de Bicri, do que Absalão. Toma tu os servos do teu senhor e persegue atrás dele, para que não ache para si cidades fortificadas e escape dos nossos olhos.
+20:7 E saíram atrás dele os homens de Joabe, e o quereteu, e o peleteu, e todos os valentes; e saíram de Jerusalém para perseguir atrás de Seba, filho de Bicri.
+20:8 Estando eles junto à pedra grande que [está] em Gibeão, Amasa veio diante deles. E Joabe [estava] cingido da sua roupa que vestia, e sobre ela o cinto da espada presa aos seus lombos na sua bainha; e, saindo ele, ela caiu.
+20:9 E disse Joabe a Amasa: Estás tu em paz, meu irmão? E a mão direita de Joabe pegou na barba de Amasa para o beijar.
+20:10 E Amasa não se guardou da espada que [estava] na mão de Joabe; e feriu-o com ela no ventre, e derramou as suas entranhas por terra, e não o [feriu] segunda vez, e morreu. E Joabe e Abisai, seu irmão, perseguiram atrás de Seba, filho de Bicri.
+20:11 E um homem dentre os moços de Joabe parou junto dele e disse: Quem se agrada de Joabe, e quem [é] de Davi, [siga] atrás de Joabe.
+20:12 E Amasa revolvia-se no sangue, no meio da estrada; e viu o homem que todo o povo parava, e removeu Amasa da estrada para o campo, e lançou sobre ele uma veste, porque via que todo o que chegava a ele parava.
+20:13 Quando foi retirado da estrada, passou cada um atrás de Joabe, para perseguir atrás de Seba, filho de Bicri.
+20:14 E passou por todas as tribos de Israel até Abel e Bete-Maaca, e todos os beritas; e ajuntaram-se e também foram atrás dele.
+20:15 E vieram e cercaram-no em Abel de Bete-Maaca, e levantaram um aterro contra a cidade, que se encostou ao antemuro; e todo o povo que [estava] com Joabe destruía para fazer cair o muro.
+20:16 E chamou uma mulher sábia desde a cidade: Ouvi, ouvi! Dizei, por favor, a Joabe: Chega até aqui, e falarei contigo.
+20:17 E chegou-se a ela, e disse a mulher: Acaso [és] tu Joabe? E disse: Eu [sou]. E disse-lhe: Ouve as palavras da tua escrava. E disse: Ouvindo [estou] eu.
+20:18 E disse, dizendo: Falando falavam no princípio, dizendo: Perguntando perguntem em Abel; e assim concluíam.
+20:19 Eu [sou das] pacíficas e fiéis de Israel. Tu procuras matar uma cidade e mãe em Israel; por que tragarias a herança de YHWH?
+20:20 E respondeu Joabe e disse: Longe, longe de mim que eu trague e que destrua!
+20:21 Não [é] assim a questão; mas um homem da montanha de Efraim, Seba, filho de Bicri, [é] o seu nome, levantou a sua mão contra o rei, contra Davi. Entregai somente a ele, e irei de sobre a cidade. E disse a mulher a Joabe: Eis que a sua cabeça te será lançada pelo muro.
+20:22 E veio a mulher a todo o povo na sua sabedoria; e cortaram a cabeça de Seba, filho de Bicri, e lançaram-na a Joabe; e tocou o shofar, e espalharam-se de sobre a cidade, cada um para as suas tendas. E Joabe voltou a Jerusalém, ao rei.
+20:23 E Joabe [estava] sobre todo o exército de Israel; e Benaia, filho de Joiada, sobre o quereteu e sobre o peleteu;
+20:24 e Adorão, sobre o tributo de trabalho; e Josafá, filho de Ailude, [era] o cronista;
+20:25 e Seva, escrivão; e Zadoque e Abiatar, sacerdotes;
+20:26 e também Ira, o jairita, era sacerdote de Davi.

@@ -21,7 +21,7 @@ Quem lê a Bíblia em português quase sempre lê uma versão, sem ver o texto d
 
 ## Escopo atual
 
-- Acervo publicado livro a livro: a Torá completa, Josué, Juízes, 1 Samuel e 2 Samuel 1–12. Os demais aparecem como "Em tradução" e o leitor pula capítulos ainda não publicados. A fonte do andamento é `public/content/bible/indice.json`.
+- Acervo publicado livro a livro: a Torá completa, Josué, Juízes, 1 Samuel e 2 Samuel 1–20. Os demais aparecem como "Em tradução" e o leitor pula capítulos ainda não publicados. A fonte do andamento é `public/content/bible/indice.json`.
 - Leitor em dois layouts: celular (< 768 px) e web (≥ 768 px, com biblioteca na lateral e painel da palavra).
 - PWA instalável (manifesto e ícones próprios).
 

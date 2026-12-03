@@ -41,3 +41,36 @@
 12:4 | 1982 | viajante
 12:17 | 1262 | comer
 12:30 | 3603 | talento (peso)
+
+# 2 Samuel 13–20
+13:2 | 6381 | ser difícil demais
+13:5 | 1262 | fazer comer
+13:6 | 1262 | comer
+13:10 | 1262 | comer
+13:39 | 5162 | consolar-se
+14:11 | 1350 a | vingar (o sangue), redimir
+14:13 | 2803 | pensar, considerar
+14:14 | 2803 | pensar, considerar
+14:20 | 5437 | mudar, rodear
+14:24 | 5437 | voltar-se, rodear
+15:34 | 6565 a | desfazer, quebrar
+17:9 | 4046 | matança, praga
+17:13 | 2256 a | corda, porção
+17:14 | 6565 a | desfazer, quebrar
+17:28 | 3335 | oleiro, formar
+18:1 | 6485 a | passar em revista, visitar
+18:5 | 328 b | brandamente, devagar
+18:7 | 4046 | matança, praga
+18:9 | 7122 | encontrar-se, acontecer
+18:12 | 3863 | se, oxalá
+18:14 | 7626 | dardo, vara
+18:16 | 8628 | tocar (instrumento)
+18:16 | 2820 | deter, poupar
+18:30 | 5437 | voltar-se, rodear
+19:7 | 3863 | se, oxalá
+19:18 | 6743 a | precipitar-se
+19:19 | 5679 | barca, vau
+20:1 | 7122 | achar-se, acontecer
+20:1 | 8628 | tocar (instrumento)
+20:12 | 5437 | remover, rodear
+20:22 | 8628 | tocar (instrumento)
