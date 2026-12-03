@@ -1,0 +1,311 @@
+# 2 Samuel 1–12 — tradução direta do hebraico (Códice de Leningrado)
+# Primeira parte do livro; os capítulos 13–24 ficam em 2sm.d/013.txt.
+# Mesmas convenções e vocabulário de 1 Samuel (1sm.d/001.txt e 017.txt).
+#   - 1:19–27 é poesia (lamentação de Davi).
+
+1:1 E aconteceu, depois da morte de Saul, que Davi voltou de ferir o amalequita; e habitou Davi em Ziclague dois dias.
+1:2 E aconteceu, no terceiro dia, que eis que um homem veio do acampamento, de junto de Saul, e as suas vestes [estavam] rasgadas, e [havia] solo sobre a sua cabeça; e aconteceu que, ao vir ele a Davi, caiu por terra e prostrou-se.
+1:3 E disse-lhe Davi: De onde vens? E disse-lhe: Do acampamento de Israel escapei.
+1:4 E disse-lhe Davi: Que aconteceu? Conta-me, por favor. E disse que o povo fugiu da guerra, e também muitos do povo caíram e morreram, e também Saul e Jônatas, seu filho, morreram.
+1:5 E disse Davi ao moço que lhe contava: Como sabes que morreu Saul, e Jônatas, seu filho?
+1:6 E disse o moço que lhe contava: Acontecendo, aconteceu [que eu estava] no monte Gilboa, e eis que Saul [estava] recostado sobre a sua lança, e eis que os carros e os donos de cavalos o alcançavam.
+1:7 E voltou-se para trás de si, e viu-me, e chamou-me; e eu disse: Eis-me.
+1:8 E disse-me: Quem [és] tu? E eu disse-lhe: Amalequita [sou] eu.
+1:9 E disse-me: Põe-te, por favor, sobre mim e mata-me, porque me agarrou a vertigem, pois ainda toda a minha alma [está] em mim.
+1:10 E pus-me sobre ele e matei-o, porque sabia que não viveria depois de ter caído; e tomei o diadema que [estava] sobre a sua cabeça e o bracelete que [estava] sobre o seu braço, e os trouxe aqui ao meu senhor.
+1:11 E segurou Davi as suas vestes e rasgou-as, e também todos os homens que [estavam] com ele.
+1:12 E prantearam, e choraram, e jejuaram até à tarde por Saul, e por Jônatas, seu filho, e pelo povo de YHWH, e pela casa de Israel, porque caíram à espada.
+1:13 E disse Davi ao moço que lhe contava: De onde [és] tu? E disse: Filho de um homem estrangeiro, amalequita, [sou] eu.
+1:14 E disse-lhe Davi: Como não temeste estender a tua mão para destruir o ungido de YHWH?
+1:15 E chamou Davi a um dos moços e disse: Aproxima-te, arremete contra ele. E feriu-o, e ele morreu.
+1:16 E disse-lhe Davi: O teu sangue [seja] sobre a tua cabeça, porque a tua boca respondeu contra ti, dizendo: Eu matei o ungido de YHWH.
+1:17 E lamentou Davi esta lamentação sobre Saul e sobre Jônatas, seu filho.
+1:18 E disse que se ensinasse aos filhos de Judá [o] arco; eis que [está] escrito no livro do Reto:
+1:19 O ornamento, ó Israel, sobre os teus altos [está] morto; como caíram os valentes!
+1:20 Não conteis em Gate, não anuncieis nas ruas de Asquelom; para que não se alegrem as filhas dos filisteus, para que não exultem as filhas dos incircuncisos.
+1:21 Montes de Gilboa, nem orvalho nem chuva [haja] sobre vós, nem campos de ofertas; porque ali foi rejeitado o escudo dos valentes, o escudo de Saul, não ungido com azeite.
+1:22 Do sangue dos mortos, da gordura dos valentes, o arco de Jônatas não retrocedia para trás, e a espada de Saul não voltava de mãos vazias.
+1:23 Saul e Jônatas, os amados e os agradáveis, na sua vida e na sua morte não se separaram; mais do que águias eram ligeiros, mais do que leões eram fortes.
+1:24 Filhas de Israel, por Saul chorai, o que vos vestia de escarlate com delícias, o que fazia subir enfeite de ouro sobre a vossa veste.
+1:25 Como caíram os valentes no meio da guerra! Jônatas, sobre os teus altos [está] morto.
+1:26 Angústia [há] para mim por ti, meu irmão Jônatas; muito agradável me eras; maravilhoso era o teu amor para mim, mais do que o amor de mulheres.
+1:27 Como caíram os valentes, e pereceram as armas de guerra!
+
+2:1 E aconteceu, depois disso, que Davi consultou a YHWH, dizendo: Subirei a uma das cidades de Judá? E disse-lhe YHWH: Sobe. E disse Davi: Para onde subirei? E disse: Para Hebrom.
+2:2 E subiu para lá Davi, e também as suas duas mulheres, Ainoã, a jezreelita, e Abigail, mulher de Nabal, o carmelita.
+2:3 E os seus homens, que [estavam] com ele, fez Davi subir, cada um e a sua casa; e habitaram nas cidades de Hebrom.
+2:4 E vieram os homens de Judá e ungiram ali a Davi por rei sobre a casa de Judá. E contaram a Davi, dizendo: Os homens de Jabes-Gileade [foram os] que sepultaram Saul.
+2:5 E enviou Davi mensageiros aos homens de Jabes-Gileade, e disse-lhes: Benditos [sede] vós de YHWH, que fizestes esta bondade ao vosso senhor, a Saul, e o sepultastes.
+2:6 E agora, faça YHWH convosco bondade e verdade; e também eu farei convosco este bem, porque fizestes esta coisa.
+2:7 E agora, fortaleçam-se as vossas mãos, e sede filhos de força, porque morreu o vosso senhor Saul; e também a mim ungiu a casa de Judá por rei sobre eles.
+2:8 E Abner, filho de Ner, chefe do exército que [era] de Saul, tomou a Is-Bosete, filho de Saul, e fê-lo passar a Maanaim.
+2:9 E fê-lo reinar sobre Gileade, e sobre o assurita, e sobre Jezreel, e sobre Efraim, e sobre Benjamim, e sobre Israel, todo ele.
+2:10 Filho de quarenta anos [era] Is-Bosete, filho de Saul, quando reinou sobre Israel, e dois anos reinou; somente a casa de Judá seguia a Davi.
+2:11 E foi o número dos dias que Davi foi rei em Hebrom sobre a casa de Judá sete anos e seis meses.
+2:12 E saiu Abner, filho de Ner, e os servos de Is-Bosete, filho de Saul, de Maanaim para Gibeom.
+2:13 E Joabe, filho de Zeruia, e os servos de Davi saíram e os encontraram junto ao açude de Gibeom, juntos; e assentaram-se estes junto ao açude de um lado, e aqueles junto ao açude do outro.
+2:14 E disse Abner a Joabe: Levantem-se, por favor, os moços e divirtam-se diante de nós. E disse Joabe: Levantem-se.
+2:15 E levantaram-se e passaram em número: doze de Benjamim e de Is-Bosete, filho de Saul, e doze dos servos de Davi.
+2:16 E agarrou cada um a cabeça do seu próximo, e a sua espada [meteu] no lado do seu próximo, e caíram juntos; e chamou-se àquele lugar Helcate-Hazurim, que [está] em Gibeom.
+2:17 E foi a guerra dura em extremo naquele dia; e foram feridos Abner e os homens de Israel diante dos servos de Davi.
+2:18 E estavam ali os três filhos de Zeruia: Joabe, e Abisai, e Asael; e Asael [era] ligeiro nos seus pés, como uma das gazelas que [estão] no campo.
+2:19 E perseguiu Asael atrás de Abner, e não se inclinou para ir à direita nem à esquerda de atrás de Abner.
+2:20 E voltou-se Abner para trás de si e disse: És tu este, Asael? E disse: Eu [sou].
+2:21 E disse-lhe Abner: Inclina-te para a tua direita ou para a tua esquerda, e agarra para ti um dos moços, e toma para ti o seu despojo. E não quis Asael desviar-se de atrás dele.
+2:22 E tornou ainda Abner a dizer a Asael: Desvia-te de atrás de mim; por que te ferirei [lançando-te] por terra? E como levantarei a minha face para Joabe, teu irmão?
+2:23 E recusou desviar-se; e feriu-o Abner no ventre com a parte de trás da lança, e saiu-lhe a lança por detrás, e caiu ali e morreu no seu lugar. E aconteceu que todo o que vinha ao lugar onde caíra Asael e morrera, parava.
+2:24 E perseguiram Joabe e Abisai atrás de Abner; e o sol se punha quando eles chegaram à colina de Amá, que [está] diante de Gia, no caminho do deserto de Gibeom.
+2:25 E ajuntaram-se os filhos de Benjamim atrás de Abner, e formaram um só molho, e puseram-se no cume de uma colina.
+2:26 E chamou Abner a Joabe e disse: Para sempre devorará a espada? Não sabes que amargura haverá no fim? E até quando não dirás ao povo que volte de atrás dos seus irmãos?
+2:27 E disse Joabe: Vive Deus, que, se não tivesses falado, então [somente] pela manhã o povo se teria retirado, cada um de atrás do seu irmão.
+2:28 E tocou Joabe o shofar, e parou todo o povo, e não perseguiram mais atrás de Israel, e não tornaram mais a pelejar.
+2:29 E Abner e os seus homens andaram pela planície toda aquela noite; e passaram o Jordão, e andaram por todo o Bitrom, e vieram a Maanaim.
+2:30 E Joabe voltou de atrás de Abner e ajuntou todo o povo; e faltavam dos servos de Davi dezenove homens e Asael.
+2:31 E os servos de Davi tinham ferido de Benjamim e dos homens de Abner; trezentos e sessenta homens morreram.
+2:32 E levantaram Asael e sepultaram-no na sepultura de seu pai, que [está em] Belém. E andaram toda a noite Joabe e os seus homens, e amanheceu-lhes em Hebrom.
+
+3:1 E foi a guerra longa entre a casa de Saul e a casa de Davi; e Davi ia se fortalecendo, e a casa de Saul ia se enfraquecendo.
+3:2 E nasceram filhos a Davi em Hebrom; e foi o seu primogênito Amnom, de Ainoã, a jezreelita.
+3:3 E o seu segundo, Quileabe, de Abigail, mulher de Nabal, o carmelita; e o terceiro, Absalão, filho de Maacá, filha de Talmai, rei de Gesur.
+3:4 E o quarto, Adonias, filho de Hagite; e o quinto, Sefatias, filho de Abital.
+3:5 E o sexto, Itreão, de Eglá, mulher de Davi. Estes nasceram a Davi em Hebrom.
+3:6 E aconteceu, enquanto havia guerra entre a casa de Saul e a casa de Davi, que Abner se fortalecia na casa de Saul.
+3:7 E Saul [tivera] uma concubina, e o seu nome [era] Rispa, filha de Aiá; e disse [Is-Bosete] a Abner: Por que entraste à concubina de meu pai?
+3:8 E irou-se muito Abner pelas palavras de Is-Bosete, e disse: Cabeça de cão [sou] eu, que [pertença] a Judá? Hoje faço bondade à casa de Saul, teu pai, aos seus irmãos e aos seus amigos, e não te entreguei na mão de Davi; e hoje visitas sobre mim a iniquidade da mulher!
+3:9 Assim faça Deus a Abner e assim lhe acrescente, se, como jurou YHWH a Davi, não lhe fizer eu assim:
+3:10 transferir o reino da casa de Saul e levantar o trono de Davi sobre Israel e sobre Judá, desde Dã até Berseba.
+3:11 E não pôde mais responder palavra a Abner, porque o temia.
+3:12 E enviou Abner mensageiros a Davi, da sua parte, dizendo: De quem [é] a terra? [e] dizendo: Corta a tua aliança comigo, e eis que a minha mão [estará] contigo, para fazer voltar a ti todo o Israel.
+3:13 E disse: Bem; eu cortarei contigo aliança. Somente uma coisa eu peço de ti, a saber: não verás a minha face, a não ser que antes tragas Mical, filha de Saul, quando vieres ver a minha face.
+3:14 E enviou Davi mensageiros a Is-Bosete, filho de Saul, dizendo: Dá-me a minha mulher, Mical, que desposei para mim por cem prepúcios de filisteus.
+3:15 E enviou Is-Bosete e tomou-a de junto do marido, de junto de Paltiel, filho de Laís.
+3:16 E foi com ela o seu marido, andando e chorando atrás dela, até Baurim; e disse-lhe Abner: Vai, volta. E voltou.
+3:17 E a palavra de Abner foi com os anciãos de Israel, dizendo: Já ontem, já anteontem, buscáveis a Davi por rei sobre vós.
+3:18 E agora, fazei-o, porque YHWH falou a Davi, dizendo: Pela mão de Davi, meu servo, salvarei o meu povo Israel da mão dos filisteus e da mão de todos os seus inimigos.
+3:19 E falou também Abner aos ouvidos de Benjamim; e foi também Abner falar aos ouvidos de Davi, em Hebrom, tudo o que [era] bom aos olhos de Israel e aos olhos de toda a casa de Benjamim.
+3:20 E veio Abner a Davi, a Hebrom, e com ele vinte homens; e fez Davi um banquete para Abner e para os homens que [estavam] com ele.
+3:21 E disse Abner a Davi: Levantar-me-ei, e irei, e ajuntarei ao meu senhor, o rei, todo o Israel, para que cortem contigo aliança, e reines em tudo o que desejar a tua alma. E despediu Davi a Abner, e ele foi em paz.
+3:22 E eis que os servos de Davi e Joabe vinham do bando, e traziam consigo muito despojo; e Abner não [estava] com Davi em Hebrom, porque [este] o tinha despedido, e ele fora em paz.
+3:23 E Joabe e todo o exército que [estava] com ele chegaram; e contaram a Joabe, dizendo: Veio Abner, filho de Ner, ao rei, e [este] o despediu, e foi em paz.
+3:24 E veio Joabe ao rei e disse: Que fizeste? Eis que veio Abner a ti; por que o despediste, e ele, indo, se foi?
+3:25 Conheces Abner, filho de Ner: para te enganar veio, e para conhecer a tua saída e a tua entrada, e para conhecer tudo o que tu fazes.
+3:26 E saiu Joabe de junto de Davi e enviou mensageiros atrás de Abner, e fizeram-no voltar da cisterna de Sirá; e Davi não [o] sabia.
+3:27 E voltou Abner a Hebrom, e desviou-o Joabe para o meio da porta, para falar com ele em sossego; e feriu-o ali no ventre, e morreu, pelo sangue de Asael, seu irmão.
+3:28 E ouviu-o Davi depois disso e disse: Inocente [sou] eu, e o meu reino, diante de YHWH, para sempre, do sangue de Abner, filho de Ner.
+3:29 Recaia sobre a cabeça de Joabe e sobre toda a casa de seu pai; e não falte da casa de Joabe quem tenha fluxo, e leproso, e quem segure o fuso, e quem caia à espada, e quem careça de pão.
+3:30 E Joabe e Abisai, seu irmão, mataram Abner, porque ele tinha matado Asael, irmão deles, em Gibeom, na guerra.
+3:31 E disse Davi a Joabe e a todo o povo que [estava] com ele: Rasgai as vossas vestes, e cingi-vos de panos de saco, e pranteai diante de Abner. E o rei Davi ia atrás do leito.
+3:32 E sepultaram Abner em Hebrom; e levantou o rei a sua voz e chorou junto à sepultura de Abner, e chorou todo o povo.
+3:33 E lamentou o rei por Abner e disse: Como morre um insensato, [assim] morreria Abner?
+3:34 As tuas mãos não [estavam] amarradas, e os teus pés não [estavam] postos em grilhões de bronze; como quem cai diante de filhos de perversidade, caíste. E tornou todo o povo a chorar por ele.
+3:35 E veio todo o povo fazer Davi comer pão, sendo ainda dia; e jurou Davi, dizendo: Assim me faça Deus e assim acrescente, se antes de se pôr o sol eu provar pão ou qualquer outra coisa.
+3:36 E todo o povo [o] reconheceu, e foi bom aos seus olhos; como tudo o que fazia o rei era bom aos olhos de todo o povo.
+3:37 E souberam todo o povo e todo o Israel, naquele dia, que não viera do rei matar Abner, filho de Ner.
+3:38 E disse o rei aos seus servos: Não sabeis que um chefe e um grande caiu hoje em Israel?
+3:39 E eu hoje [sou] fraco, embora ungido rei; e estes homens, filhos de Zeruia, [são] mais duros do que eu. Pague YHWH ao que faz o mal conforme o seu mal.
+
+4:1 E ouviu o filho de Saul que Abner morrera em Hebrom, e afrouxaram-se as suas mãos, e todo o Israel se perturbou.
+4:2 E o filho de Saul tinha dois homens, chefes de bandos: o nome de um, Baaná, e o nome do segundo, Recabe, filhos de Rimom, o beerotita, dos filhos de Benjamim; porque também Beerote é considerada de Benjamim.
+4:3 E fugiram os beerotitas para Gitaim, e ali têm sido peregrinos até este dia.
+4:4 E Jônatas, filho de Saul, tinha um filho ferido de ambos os pés. Filho de cinco anos era quando veio a notícia de Saul e de Jônatas, desde Jezreel; e levantou-o a sua ama e fugiu; e aconteceu que, apressando-se ela a fugir, ele caiu e ficou coxo; e o seu nome [era] Mefibosete.
+4:5 E foram os filhos de Rimom, o beerotita, Recabe e Baaná, e vieram, ao calor do dia, à casa de Is-Bosete; e ele [estava] deitado no leito do meio-dia.
+4:6 E ali vieram até ao meio da casa, [como] quem toma trigo, e feriram-no no ventre; e Recabe e Baaná, seu irmão, escaparam.
+4:7 E entraram na casa, estando ele deitado sobre o seu leito, no quarto de dormir, e feriram-no, e mataram-no, e tiraram-lhe a cabeça; e tomaram a sua cabeça e foram pelo caminho da planície toda a noite.
+4:8 E trouxeram a cabeça de Is-Bosete a Davi, em Hebrom, e disseram ao rei: Eis a cabeça de Is-Bosete, filho de Saul, teu inimigo, que buscava a tua alma; e deu YHWH ao meu senhor, o rei, vinganças neste dia, de Saul e da sua semente.
+4:9 E respondeu Davi a Recabe e a Baaná, seu irmão, filhos de Rimom, o beerotita, e disse-lhes: Vive YHWH, que resgatou a minha alma de toda angústia,
+4:10 que aquele que me contou, dizendo: Eis que morreu Saul — e ele era aos seus olhos como quem traz boa notícia —, eu o agarrei e o matei em Ziclague, para lhe dar a [paga da] boa notícia.
+4:11 Quanto mais quando homens ímpios mataram um homem justo na sua casa, sobre o seu leito! E agora, não buscarei o seu sangue da vossa mão e não vos eliminarei da terra?
+4:12 E ordenou Davi aos moços, e mataram-nos, e cortaram as suas mãos e os seus pés, e penduraram-nos junto ao açude, em Hebrom; e a cabeça de Is-Bosete tomaram e sepultaram na sepultura de Abner, em Hebrom.
+
+5:1 E vieram todas as tribos de Israel a Davi, a Hebrom, e disseram, dizendo: Eis-nos, o teu osso e a tua carne [somos] nós.
+5:2 Já ontem, já anteontem, sendo Saul rei sobre nós, tu eras o que fazia sair e o que trazia Israel; e disse-te YHWH: Tu apascentarás o meu povo, Israel, e tu serás líder sobre Israel.
+5:3 E vieram todos os anciãos de Israel ao rei, a Hebrom, e cortou com eles o rei Davi aliança em Hebrom, diante de YHWH; e ungiram a Davi por rei sobre Israel.
+5:4 Filho de trinta anos [era] Davi quando reinou; quarenta anos reinou.
+5:5 Em Hebrom reinou sobre Judá sete anos e seis meses; e em Jerusalém reinou trinta e três anos sobre todo o Israel e Judá.
+5:6 E foi o rei e os seus homens a Jerusalém, contra o jebuseu, habitante da terra; e falou a Davi, dizendo: Não entrarás aqui, mas os cegos e os coxos te repelirão; querendo dizer: Davi não entrará aqui.
+5:7 E tomou Davi a fortaleza de Sião; ela [é] a cidade de Davi.
+5:8 E disse Davi naquele dia: Todo o que ferir o jebuseu, que alcance o canal, e os coxos e os cegos, odiados da alma de Davi. Por isso dizem: Cego e coxo não entrarão na casa.
+5:9 E habitou Davi na fortaleza e chamou-a cidade de Davi; e edificou Davi ao redor, desde o Milo para dentro.
+5:10 E ia Davi, andando e engrandecendo-se, e YHWH, Deus dos Exércitos, [era] com ele.
+5:11 E enviou Hirão, rei de Tiro, mensageiros a Davi, e madeiras de cedro, e artífices de madeira e artífices de pedra de parede; e edificaram uma casa a Davi.
+5:12 E soube Davi que YHWH o tinha estabelecido por rei sobre Israel, e que tinha elevado o seu reino por causa do seu povo Israel.
+5:13 E tomou Davi ainda concubinas e mulheres de Jerusalém, depois que veio de Hebrom; e nasceram ainda a Davi filhos e filhas.
+5:14 E estes [são] os nomes dos que lhe nasceram em Jerusalém: Samua, e Sobabe, e Natã, e Salomão,
+5:15 e Ibar, e Elisua, e Nefegue, e Jafia,
+5:16 e Elisama, e Eliada, e Elifelete.
+5:17 E ouviram os filisteus que tinham ungido a Davi por rei sobre Israel, e subiram todos os filisteus para buscar Davi; e ouviu-o Davi e desceu à fortaleza.
+5:18 E os filisteus vieram e espalharam-se no vale dos refains.
+5:19 E consultou Davi a YHWH, dizendo: Subirei contra os filisteus? Dá-los-ás na minha mão? E disse YHWH a Davi: Sobe, porque dando darei os filisteus na tua mão.
+5:20 E veio Davi a Baal-Perazim, e feriu-os ali Davi, e disse: Rompeu YHWH os meus inimigos diante de mim, como rompimento de águas. Por isso chamou o nome daquele lugar Baal-Perazim.
+5:21 E deixaram ali os seus ídolos, e levaram-nos Davi e os seus homens.
+5:22 E tornaram ainda os filisteus a subir, e espalharam-se no vale dos refains.
+5:23 E consultou Davi a YHWH, e [este] disse: Não subirás; rodeia por detrás deles e vem a eles de defronte das balsameiras.
+5:24 E seja que, ouvindo tu o som de marcha nas copas das balsameiras, então te apressarás, porque então saiu YHWH diante de ti, para ferir o acampamento dos filisteus.
+5:25 E fez Davi assim, como lhe ordenara YHWH, e feriu os filisteus desde Geba até chegares a Gezer.
+
+6:1 E tornou Davi a ajuntar todos os escolhidos em Israel, trinta mil.
+6:2 E levantou-se e foi Davi, e todo o povo que [estava] com ele, de Baale-Judá, para fazer subir de lá a arca de Deus, sobre a qual é chamado o Nome, o nome de YHWH dos Exércitos, que se assenta [sobre] os querubins sobre ela.
+6:3 E puseram a arca de Deus sobre um carro novo e levaram-na da casa de Abinadabe, que [está] na colina; e Uzá e Aiô, filhos de Abinadabe, conduziam o carro novo.
+6:4 E levaram-na da casa de Abinadabe, que [está] na colina, com a arca de Deus; e Aiô ia adiante da arca.
+6:5 E Davi e toda a casa de Israel divertiam-se diante de YHWH com todo [tipo de instrumentos] de madeiras de cipreste, e com liras, e com harpas, e com tamboris, e com chocalhos, e com címbalos.
+6:6 E vieram até à eira de Nacom, e estendeu Uzá [a mão] à arca de Deus e agarrou-a, porque os bois a deixaram pender.
+6:7 E acendeu-se a ira de YHWH contra Uzá, e feriu-o ali Deus por causa da irreverência; e morreu ali, junto à arca de Deus.
+6:8 E irou-se Davi, porque YHWH rompera um rompimento em Uzá; e chamou-se aquele lugar Perez-Uzá, até este dia.
+6:9 E temeu Davi a YHWH naquele dia e disse: Como virá a mim a arca de YHWH?
+6:10 E não quis Davi levar para junto de si a arca de YHWH, para a cidade de Davi; e desviou-a Davi para a casa de Obede-Edom, o geteu.
+6:11 E ficou a arca de YHWH na casa de Obede-Edom, o geteu, três meses; e abençoou YHWH a Obede-Edom e a toda a sua casa.
+6:12 E foi contado ao rei Davi, dizendo: Abençoou YHWH a casa de Obede-Edom e tudo o que [é] dele, por causa da arca de Deus. E foi Davi e fez subir a arca de Deus da casa de Obede-Edom à cidade de Davi, com alegria.
+6:13 E aconteceu que, quando os que levavam a arca de YHWH tinham dado seis passos, sacrificou um boi e um animal cevado.
+6:14 E Davi dançava com toda a força diante de YHWH; e Davi [estava] cingido de um éfode de linho.
+6:15 E Davi e toda a casa de Israel faziam subir a arca de YHWH com brados e com som de shofar.
+6:16 E aconteceu que, ao entrar a arca de YHWH na cidade de Davi, Mical, filha de Saul, olhou pela janela, e viu o rei Davi saltando e dançando diante de YHWH, e desprezou-o no seu coração.
+6:17 E trouxeram a arca de YHWH e puseram-na no seu lugar, no meio da tenda que Davi lhe estendera; e fez Davi subir holocaustos diante de YHWH e ofertas pacíficas.
+6:18 E acabou Davi de fazer subir o holocausto e as ofertas pacíficas, e abençoou o povo em nome de YHWH dos Exércitos.
+6:19 E repartiu a todo o povo, a toda a multidão de Israel, desde o homem até à mulher, a cada um um bolo de pão, e uma porção, e um bolo de passas; e foi todo o povo, cada um para a sua casa.
+6:20 E voltou Davi para abençoar a sua casa; e saiu Mical, filha de Saul, ao encontro de Davi e disse: Quão honrado foi hoje o rei de Israel, que se descobriu hoje aos olhos das escravas dos seus servos, como descobrindo se descobre um dos vazios!
+6:21 E disse Davi a Mical: Diante de YHWH, que me escolheu em vez de teu pai e em vez de toda a sua casa, para me ordenar líder sobre o povo de YHWH, sobre Israel, diante de YHWH me divertirei.
+6:22 E mais ainda do que isto me aviltarei, e serei baixo aos meus olhos; mas com as escravas de que falaste, com elas serei honrado.
+6:23 E Mical, filha de Saul, não teve criança até ao dia da sua morte.
+
+7:1 E aconteceu que, quando o rei habitava na sua casa, e YHWH lhe tinha dado descanso, ao redor, de todos os seus inimigos,
+7:2 disse o rei a Natã, o profeta: Vê, por favor: eu habito numa casa de cedros, e a arca de Deus habita no meio da cortina.
+7:3 E disse Natã ao rei: Tudo o que [está] no teu coração, vai, faze-o, porque YHWH [é] contigo.
+7:4 E aconteceu naquela noite que veio a palavra de YHWH a Natã, dizendo:
+7:5 Vai e dize ao meu servo, a Davi: Assim disse YHWH: Tu me edificarás uma casa para eu habitar?
+7:6 Porque não habitei em casa desde o dia em que fiz subir os filhos de Israel do Egito até este dia, mas andava em tenda e em tabernáculo.
+7:7 Em tudo por onde andei entre todos os filhos de Israel, acaso falei [alguma] palavra a uma das tribos de Israel, à qual ordenei apascentar o meu povo, Israel, dizendo: Por que não me edificastes uma casa de cedros?
+7:8 E agora, assim dirás ao meu servo, a Davi: Assim disse YHWH dos Exércitos: Eu te tomei da pastagem, de detrás das ovelhas, para seres líder sobre o meu povo, sobre Israel.
+7:9 E fui contigo em tudo por onde andaste, e cortei todos os teus inimigos de diante de ti; e farei para ti um nome grande, como o nome dos grandes que [há] na terra.
+7:10 E porei um lugar para o meu povo, para Israel, e o plantarei, e habitará no seu lugar, e não mais estremecerá; e não tornarão os filhos de perversidade a afligi-lo, como no princípio,
+7:11 e desde o dia em que ordenei juízes sobre o meu povo Israel. E te darei descanso de todos os teus inimigos; e YHWH te declara que YHWH te fará uma casa.
+7:12 Quando se completarem os teus dias e te deitares com os teus pais, levantarei a tua semente depois de ti, que sairá das tuas entranhas, e estabelecerei o seu reino.
+7:13 Ele edificará uma casa ao meu nome, e estabelecerei o trono do seu reino para sempre.
+7:14 Eu lhe serei por pai, e ele me será por filho; o qual, quando cometer iniquidade, o repreenderei com vara de homens e com golpes de filhos de homem.
+7:15 E a minha bondade não se desviará dele, como [a] desviei de Saul, que desviei de diante de ti.
+7:16 E serão firmes a tua casa e o teu reino para sempre diante de ti; o teu trono será estabelecido para sempre.
+7:17 Conforme todas estas palavras e conforme toda esta visão, assim falou Natã a Davi.
+7:18 E entrou o rei Davi, e assentou-se diante de YHWH, e disse: Quem [sou] eu, Senhor YHWH, e quem [é] a minha casa, para que me trouxesses até aqui?
+7:19 E ainda isto foi pouco aos teus olhos, Senhor YHWH, e falaste também acerca da casa do teu servo para [um tempo] distante; e esta [é] a instrução do homem, Senhor YHWH!
+7:20 E que mais continuará Davi a falar-te? Pois tu conheces o teu servo, Senhor YHWH.
+7:21 Por causa da tua palavra e segundo o teu coração fizeste toda esta grandeza, para fazê-la saber ao teu servo.
+7:22 Por isso és grande, Senhor YHWH; porque não há como tu, e não há Deus além de ti, conforme tudo o que ouvimos com os nossos ouvidos.
+7:23 E quem [é] como o teu povo, como Israel, nação única na terra, a quem Deus foi resgatar para si por povo, e pôr para si um nome, e fazer por vós a grandeza, e coisas temíveis pela tua terra, diante do teu povo, que resgataste para ti do Egito, [das] nações e dos seus deuses?
+7:24 E estabeleceste para ti o teu povo Israel por teu povo para sempre; e tu, YHWH, foste para eles por Deus.
+7:25 E agora, YHWH Deus, a palavra que falaste acerca do teu servo e acerca da sua casa, confirma-a para sempre, e faze como falaste.
+7:26 E engrandeça-se o teu nome para sempre, dizendo-se: YHWH dos Exércitos [é] Deus sobre Israel; e a casa do teu servo Davi seja estabelecida diante de ti.
+7:27 Porque tu, YHWH dos Exércitos, Deus de Israel, descobriste o ouvido do teu servo, dizendo: Uma casa te edificarei. Por isso o teu servo achou o seu coração para orar a ti esta oração.
+7:28 E agora, Senhor YHWH, tu, tu [és] o Deus, e as tuas palavras serão verdade; e falaste ao teu servo este bem.
+7:29 E agora, consente e abençoa a casa do teu servo, para estar para sempre diante de ti; porque tu, Senhor YHWH, falaste, e pela tua bênção seja abençoada a casa do teu servo para sempre.
+
+8:1 E aconteceu, depois disso, que Davi feriu os filisteus e os subjugou; e tomou Davi Metegue-Amá da mão dos filisteus.
+8:2 E feriu Moabe, e mediu-os com a corda, fazendo-os deitar por terra; e mediu duas cordas para matar e uma corda cheia para deixar viver. E foi Moabe para Davi por servos, que traziam oferta de manjares.
+8:3 E feriu Davi a Hadadezer, filho de Reobe, rei de Zobá, quando este ia fazer voltar a sua mão ao rio Eufrates.
+8:4 E tomou Davi dele mil e setecentos cavaleiros e vinte mil homens de pé; e jarretou Davi todos os [cavalos dos] carros, mas deixou deles cem carros.
+8:5 E veio Arã de Damasco para socorrer Hadadezer, rei de Zobá; e feriu Davi em Arã vinte e dois mil homens.
+8:6 E pôs Davi guarnições em Arã de Damasco, e foi Arã para Davi por servos, que traziam oferta de manjares. E salvou YHWH a Davi em tudo por onde andou.
+8:7 E tomou Davi os escudos de ouro que estavam com os servos de Hadadezer e trouxe-os a Jerusalém.
+8:8 E de Betá e de Berotai, cidades de Hadadezer, tomou o rei Davi bronze em grandíssima quantidade.
+8:9 E ouviu Toí, rei de Hamate, que Davi tinha ferido todo o exército de Hadadezer.
+8:10 E enviou Toí a Jorão, seu filho, ao rei Davi, para lhe perguntar pela paz e para abençoá-lo, porque tinha pelejado contra Hadadezer e o tinha ferido, pois Hadadezer era homem de guerras contra Toí; e na sua mão havia utensílios de prata, e utensílios de ouro, e utensílios de bronze.
+8:11 Também estes consagrou o rei Davi a YHWH, com a prata e o ouro que consagrara de todas as nações que subjugara:
+8:12 de Arã, e de Moabe, e dos filhos de Amom, e dos filisteus, e de Amaleque, e do despojo de Hadadezer, filho de Reobe, rei de Zobá.
+8:13 E fez Davi um nome, quando voltou de ferir Arã no vale do Sal, dezoito mil.
+8:14 E pôs em Edom guarnições; em todo o Edom pôs guarnições, e todo o Edom ficou por servos de Davi. E salvou YHWH a Davi em tudo por onde andou.
+8:15 E reinou Davi sobre todo o Israel; e Davi fazia juízo e justiça a todo o seu povo.
+8:16 E Joabe, filho de Zeruia, [estava] sobre o exército; e Josafá, filho de Ailude, [era] o cronista;
+8:17 e Zadoque, filho de Aitube, e Aimeleque, filho de Abiatar, [eram] sacerdotes; e Seraías, o escriba;
+8:18 e Benaia, filho de Joiada, [estava sobre] o quereteu e o peleteu; e os filhos de Davi eram sacerdotes.
+
+9:1 E disse Davi: Há ainda alguém que tenha sobrado da casa de Saul, para que eu faça com ele bondade por causa de Jônatas?
+9:2 E a casa de Saul [tinha] um servo, e o seu nome [era] Ziba; e chamaram-no a Davi. E disse-lhe o rei: És tu Ziba? E disse: Teu servo.
+9:3 E disse o rei: Não há mais ninguém da casa de Saul, para que eu faça com ele bondade de Deus? E disse Ziba ao rei: Ainda [há] um filho de Jônatas, ferido de ambos os pés.
+9:4 E disse-lhe o rei: Onde [está] ele? E disse Ziba ao rei: Eis que ele [está] na casa de Maquir, filho de Amiel, em Lo-Debar.
+9:5 E enviou o rei Davi e tomou-o da casa de Maquir, filho de Amiel, de Lo-Debar.
+9:6 E veio Mefibosete, filho de Jônatas, filho de Saul, a Davi, e caiu sobre o seu rosto, e prostrou-se. E disse Davi: Mefibosete! E disse: Eis o teu servo.
+9:7 E disse-lhe Davi: Não temas, porque fazendo farei contigo bondade por causa de Jônatas, teu pai, e te restituirei todo o campo de Saul, teu pai; e tu comerás pão à minha mesa continuamente.
+9:8 E prostrou-se e disse: Que [é] o teu servo, para que te voltasses para um cão morto como eu?
+9:9 E chamou o rei a Ziba, moço de Saul, e disse-lhe: Tudo o que era de Saul e de toda a sua casa dei ao filho do teu senhor.
+9:10 E lavrarás para ele o solo, tu, e os teus filhos, e os teus servos, e trarás [os frutos], e haverá para o filho do teu senhor pão, e o comerá; mas Mefibosete, filho do teu senhor, comerá continuamente pão à minha mesa. E Ziba [tinha] quinze filhos e vinte servos.
+9:11 E disse Ziba ao rei: Conforme tudo o que ordenar o meu senhor, o rei, ao seu servo, assim fará o teu servo. E Mefibosete comia à minha mesa, como um dos filhos do rei.
+9:12 E Mefibosete [tinha] um filho pequeno, e o seu nome [era] Mica; e todos os que habitavam na casa de Ziba [eram] servos de Mefibosete.
+9:13 E Mefibosete habitava em Jerusalém, porque à mesa do rei continuamente ele comia; e ele [era] coxo de ambos os pés.
+
+10:1 E aconteceu, depois disso, que morreu o rei dos filhos de Amom, e reinou Hanum, seu filho, em seu lugar.
+10:2 E disse Davi: Farei bondade com Hanum, filho de Naás, como seu pai fez comigo bondade. E enviou Davi, pela mão dos seus servos, a consolá-lo acerca de seu pai; e vieram os servos de Davi à terra dos filhos de Amom.
+10:3 E disseram os chefes dos filhos de Amom a Hanum, seu senhor: Acaso honra Davi a teu pai aos teus olhos, porque te enviou consoladores? Não foi para investigar a cidade, e para espiá-la, e para transtorná-la, que Davi enviou os seus servos a ti?
+10:4 E tomou Hanum os servos de Davi, e rapou metade da barba deles, e cortou as suas vestes pela metade, até às suas nádegas, e despediu-os.
+10:5 E contaram-no a Davi, e [este] enviou ao encontro deles, porque os homens estavam muito envergonhados. E disse o rei: Ficai em Jericó até que cresça a vossa barba, e então voltareis.
+10:6 E viram os filhos de Amom que se tinham tornado odiosos a Davi; e enviaram os filhos de Amom e contrataram Arã de Bete-Reobe e Arã de Zobá, vinte mil homens de pé, e o rei de Maacá, mil homens, e os homens de Tobe, doze mil homens.
+10:7 E ouviu-o Davi e enviou Joabe e todo o exército dos valentes.
+10:8 E saíram os filhos de Amom e ordenaram a batalha à entrada da porta; e Arã de Zobá e de Reobe, e os homens de Tobe e Maacá, [estavam] à parte, no campo.
+10:9 E viu Joabe que a frente da batalha estava contra ele pela frente e por detrás; e escolheu dentre todos os escolhidos de Israel e ordenou-[os] ao encontro de Arã.
+10:10 E o resto do povo entregou na mão de Abisai, seu irmão, e [este] ordenou-o ao encontro dos filhos de Amom.
+10:11 E disse: Se Arã for mais forte do que eu, tu me serás por salvação; e se os filhos de Amom forem mais fortes do que tu, irei para te salvar.
+10:12 Sê forte, e fortaleçamo-nos em favor do nosso povo e em favor das cidades do nosso Deus; e YHWH fará o que [for] bom aos seus olhos.
+10:13 E aproximou-se Joabe, e o povo que [estava] com ele, para a batalha contra Arã, e fugiram de diante dele.
+10:14 E os filhos de Amom viram que Arã fugira, e fugiram de diante de Abisai e entraram na cidade. E voltou Joabe de sobre os filhos de Amom e veio a Jerusalém.
+10:15 E viu Arã que fora ferido diante de Israel, e reuniram-se juntos.
+10:16 E enviou Hadadezer e fez sair Arã que [estava] do outro lado do rio; e vieram a Helã, e Sobaque, chefe do exército de Hadadezer, [ia] diante deles.
+10:17 E foi contado a Davi, e [este] reuniu todo o Israel, e passou o Jordão, e veio a Helã; e Arã ordenou-se ao encontro de Davi e pelejaram com ele.
+10:18 E fugiu Arã de diante de Israel; e matou Davi, de Arã, setecentos [homens de] carros e quarenta mil cavaleiros; e a Sobaque, chefe do seu exército, feriu, e morreu ali.
+10:19 E viram todos os reis, servos de Hadadezer, que tinham sido feridos diante de Israel, e fizeram paz com Israel e serviram-nos; e temeu Arã socorrer ainda os filhos de Amom.
+
+11:1 E aconteceu, na volta do ano, no tempo em que saem os reis, que enviou Davi a Joabe, e os seus servos com ele, e todo o Israel, e destruíram os filhos de Amom e sitiaram Rabá; mas Davi habitava em Jerusalém.
+11:2 E aconteceu, à hora da tarde, que se levantou Davi do seu leito e andava sobre o terraço da casa do rei, e viu de cima do terraço uma mulher que se banhava; e a mulher [era] muito formosa de aparência.
+11:3 E enviou Davi e informou-se da mulher; e [alguém] disse: Acaso não [é] esta Bate-Seba, filha de Eliã, mulher de Urias, o heteu?
+11:4 E enviou Davi mensageiros e tomou-a; e ela veio a ele, e deitou-se com ela (e ela estava se santificando da sua impureza); e voltou para a sua casa.
+11:5 E concebeu a mulher; e enviou e contou a Davi, e disse: Grávida [estou] eu.
+11:6 E enviou Davi a Joabe, [dizendo]: Envia-me Urias, o heteu. E enviou Joabe Urias a Davi.
+11:7 E veio Urias a ele; e perguntou Davi pela paz de Joabe, e pela paz do povo, e pela paz da guerra.
+11:8 E disse Davi a Urias: Desce à tua casa e lava os teus pés. E saiu Urias da casa do rei, e saiu atrás dele um presente do rei.
+11:9 E deitou-se Urias à entrada da casa do rei, com todos os servos do seu senhor, e não desceu à sua casa.
+11:10 E contaram-no a Davi, dizendo: Urias não desceu à sua casa. E disse Davi a Urias: Acaso não vens tu de viagem? Por que não desceste à tua casa?
+11:11 E disse Urias a Davi: A arca, e Israel, e Judá habitam em cabanas, e o meu senhor Joabe e os servos do meu senhor acampam sobre a face do campo; e eu entrarei na minha casa para comer, e beber, e deitar-me com a minha mulher? Pela tua vida e pela vida da tua alma, não farei tal coisa!
+11:12 E disse Davi a Urias: Fica aqui também hoje, e amanhã te despedirei. E ficou Urias em Jerusalém naquele dia e no dia seguinte.
+11:13 E chamou-o Davi, e comeu diante dele e bebeu, e [Davi] o embriagou; e saiu à tarde para deitar-se no seu leito com os servos do seu senhor, e à sua casa não desceu.
+11:14 E aconteceu pela manhã que Davi escreveu uma carta a Joabe e enviou-a pela mão de Urias.
+11:15 E escreveu na carta, dizendo: Ponde Urias defronte da face da batalha mais forte, e retirai-vos de detrás dele, para que seja ferido e morra.
+11:16 E aconteceu que, observando Joabe a cidade, pôs Urias no lugar onde sabia que ali [havia] homens de força.
+11:17 E saíram os homens da cidade e pelejaram com Joabe; e caíram [alguns] do povo, dos servos de Davi, e morreu também Urias, o heteu.
+11:18 E enviou Joabe e contou a Davi todas as coisas da guerra.
+11:19 E ordenou ao mensageiro, dizendo: Quando acabares de falar ao rei todas as coisas da guerra,
+11:20 e acontecer que suba o furor do rei, e te diga: Por que vos aproximastes da cidade para pelejar? Não sabíeis que atirariam de cima do muro?
+11:21 Quem feriu Abimeleque, filho de Jerubesete? Não [foi] uma mulher que lançou sobre ele uma pedra superior de moinho de cima do muro, e ele morreu em Tebes? Por que vos aproximastes do muro? Então dirás: Também o teu servo Urias, o heteu, morreu.
+11:22 E foi o mensageiro, e chegou, e contou a Davi tudo para o que Joabe o enviara.
+11:23 E disse o mensageiro a Davi: Os homens prevaleceram contra nós e saíram contra nós ao campo; e fomos sobre eles até à entrada da porta.
+11:24 E os atiradores atiraram contra os teus servos de cima do muro, e morreram [alguns] dos servos do rei, e também o teu servo Urias, o heteu, morreu.
+11:25 E disse Davi ao mensageiro: Assim dirás a Joabe: Não seja má aos teus olhos esta coisa, porque a espada devora tanto este como aquele; fortalece a tua batalha contra a cidade e derriba-a. E anima-o.
+11:26 E ouviu a mulher de Urias que morrera Urias, seu marido, e pranteou pelo seu senhor.
+11:27 E passou o luto, e enviou Davi e recolheu-a à sua casa, e ela lhe foi por mulher e deu-lhe à luz um filho. Mas a coisa que Davi fez foi má aos olhos de YHWH.
+
+12:1 E enviou YHWH a Natã a Davi. E veio a ele e disse-lhe: Dois homens havia numa cidade, um rico e um pobre.
+12:2 O rico tinha ovelhas e gado em grande quantidade.
+12:3 E o pobre não [tinha] nada, senão uma cordeira pequena, que comprara; e manteve-a viva, e ela cresceu com ele e com os seus filhos juntamente; do seu bocado comia, e do seu copo bebia, e no seu seio se deitava, e lhe era como filha.
+12:4 E veio um viajante ao homem rico, e [este] poupou-se de tomar das suas ovelhas e do seu gado para preparar para o caminhante que viera a ele; e tomou a cordeira do homem pobre e preparou-a para o homem que viera a ele.
+12:5 E acendeu-se muito a ira de Davi contra o homem, e disse a Natã: Vive YHWH, que filho de morte [é] o homem que fez isso!
+12:6 E a cordeira restituirá quatro vezes, porque fez tal coisa e porque não teve compaixão.
+12:7 E disse Natã a Davi: Tu [és] o homem! Assim disse YHWH, Deus de Israel: Eu te ungi por rei sobre Israel e eu te livrei da mão de Saul.
+12:8 E dei-te a casa do teu senhor, e as mulheres do teu senhor no teu seio, e dei-te a casa de Israel e de Judá; e, se [isso fosse] pouco, eu te acrescentaria tais e tais coisas.
+12:9 Por que desprezaste a palavra de YHWH, para fazer o mal aos meus olhos? A Urias, o heteu, feriste à espada, e a sua mulher tomaste para ti por mulher, e a ele mataste com a espada dos filhos de Amom.
+12:10 E agora, não se desviará a espada da tua casa para sempre, porque me desprezaste e tomaste a mulher de Urias, o heteu, para te ser por mulher.
+12:11 Assim disse YHWH: Eis que eu levanto contra ti um mal da tua casa, e tomarei as tuas mulheres aos teus olhos e as darei ao teu próximo, e ele se deitará com as tuas mulheres aos olhos deste sol.
+12:12 Porque tu o fizeste em segredo, mas eu farei esta coisa diante de todo o Israel e diante do sol.
+12:13 E disse Davi a Natã: Pequei contra YHWH. E disse Natã a Davi: Também YHWH fez passar o teu pecado; não morrerás.
+12:14 Todavia, porque desprezando desprezaste os inimigos de YHWH com esta coisa, também o filho que te nasceu morrendo morrerá.
+12:15 E foi Natã para a sua casa. E feriu YHWH a criança que a mulher de Urias dera à luz a Davi, e adoeceu gravemente.
+12:16 E buscou Davi a Deus pelo moço; e jejuou Davi um jejum, e entrava, e passava a noite, e deitava-se por terra.
+12:17 E levantaram-se os anciãos da sua casa [e foram] a ele para o fazerem levantar da terra; mas não quis, e não comeu com eles pão.
+12:18 E aconteceu, no sétimo dia, que morreu a criança. E temeram os servos de Davi contar-lhe que a criança morrera, porque diziam: Eis que, estando a criança viva, nós lhe falávamos e não ouvia a nossa voz; e como lhe diremos: A criança morreu? E fará um mal.
+12:19 E viu Davi que os seus servos cochichavam, e entendeu Davi que a criança morrera; e disse Davi aos seus servos: Morreu a criança? E disseram: Morreu.
+12:20 E levantou-se Davi da terra, e lavou-se, e ungiu-se, e mudou as suas roupas, e entrou na casa de YHWH, e prostrou-se; e veio à sua casa, e pediu, e puseram-lhe pão, e comeu.
+12:21 E disseram-lhe os seus servos: Que coisa [é] esta que fizeste? Pela criança viva jejuaste e choraste; e, quando morreu a criança, levantaste-te e comeste pão.
+12:22 E disse: Enquanto a criança [estava] viva, jejuei e chorei, porque disse: Quem sabe se YHWH se compadecerá de mim e viverá a criança?
+12:23 E agora morreu; por que eu jejuaria? Poderei eu fazê-la voltar ainda? Eu vou para ela, mas ela não voltará para mim.
+12:24 E consolou Davi a Bate-Seba, sua mulher, e entrou a ela e deitou-se com ela; e deu à luz um filho, e chamou o seu nome Salomão. E YHWH o amou,
+12:25 e enviou pela mão de Natã, o profeta, e [este] chamou o seu nome Jedidias, por causa de YHWH.
+12:26 E pelejou Joabe contra Rabá dos filhos de Amom e tomou a cidade real.
+12:27 E enviou Joabe mensageiros a Davi e disse: Pelejei contra Rabá; também tomei a cidade das águas.
+12:28 E agora, reúne o resto do povo, e acampa contra a cidade, e toma-a, para que não tome eu a cidade e se chame sobre ela o meu nome.
+12:29 E reuniu Davi todo o povo, e foi a Rabá, e pelejou contra ela, e tomou-a.
+12:30 E tomou a coroa do rei deles de sobre a sua cabeça, e o seu peso [era] um talento de ouro, e [havia nela] pedra preciosa; e foi [posta] sobre a cabeça de Davi. E o despojo da cidade tirou em grande quantidade.
+12:31 E o povo que [estava] nela tirou, e pô-lo à serra, e às picaretas de ferro, e aos machados de ferro, e fê-lo passar ao forno de tijolos; e assim fazia a todas as cidades dos filhos de Amom. E voltou Davi, e todo o povo, a Jerusalém.

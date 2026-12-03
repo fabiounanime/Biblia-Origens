@@ -1,0 +1,43 @@
+# Sentido de uma palavra num versículo, quando difere do primeiro sentido do glossário.
+# Formato: capítulo:versículo | lema | sentido   (lema#2 = só a 2ª ocorrência no versículo)
+# Veja tools/acervo/contexto.mjs.
+
+# מִמֶּנּוּ: a OSHB marca "de nós" (1ª plural); aqui é "dele" (3ª masculino singular).
+7:15 | @4 | de + ele (dele) | Preposição; com sufixo de 3ª pessoa masculino singular
+8:4 | @3 | de + ele (dele) | Preposição; com sufixo de 3ª pessoa masculino singular
+8:4 | @18 | de + ele (dele) | Preposição; com sufixo de 3ª pessoa masculino singular
+
+# וְהֵנָּה: a OSHB marca o pronome "elas"; traduzido como "ali" (veja a nota).
+4:6 | @1 | e + ali | Conjunção + advérbio (ou pronome "elas")
+
+# O sentido em destaque no glossário engana nestes versículos.
+1:6 | 1167 | dono, senhor
+1:15 | 6293 | arremeter, encontrar
+1:26 | 6887 b | angustiar, atar
+2:28 | 8628 | tocar (instrumento)
+2:30 | 6485 a | faltar, sentir a falta
+3:8 | 4672 | entregar, achar
+3:29 | 2342 a | recair, girar
+3:35 | 1262 | comer
+4:4 | 539 | criar (como ama)
+4:11 | 1197 a | eliminar, queimar
+5:18 | 5203 | espalhar-se, deixar
+5:22 | 5203 | espalhar-se, deixar
+5:24 | 2782 | apressar-se, agir com decisão
+6:6 | 8058 | deixar pender, soltar
+6:13 | 6805 | dar passos, marchar
+7:9 | 3772 | cortar, exterminar
+7:14 | 7626 | vara, cetro
+8:2 | 2256 a | corda, porção
+8:6 | 5333 | guarnição
+8:9 | 2426 | exército
+8:14 | 5333 | guarnição
+8:16 | 2142 | cronista, o que faz lembrar
+9:3 | 657 a | não mais, fim
+10:4 | 3772 | cortar
+10:19 | 7999 a | fazer paz
+11:21 | 6400 | pedra de moinho, pedaço
+11:21 | 7393 | mó de cima
+12:4 | 1982 | viajante
+12:17 | 1262 | comer
+12:30 | 3603 | talento (peso)
