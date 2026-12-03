@@ -1,0 +1,65 @@
+# 2 Samuel 1–12 — tradução direta do hebraico (Códice de Leningrado)
+# Primeira parte do livro; os capítulos 13–24 virão em 2sm.d/013.txt.
+# Mesmas convenções e vocabulário de 1 Samuel (1sm.d/001.txt e 017.txt).
+#   - 1:19–27 é poesia (lamentação de Davi).
+
+1:1 E aconteceu, depois da morte de Saul, que Davi voltou de ferir o amalequita; e habitou Davi em Ziclague dois dias.
+1:2 E aconteceu, no terceiro dia, que eis que um homem veio do acampamento, de junto de Saul, e as suas vestes [estavam] rasgadas, e [havia] solo sobre a sua cabeça; e aconteceu que, ao vir ele a Davi, caiu por terra e prostrou-se.
+1:3 E disse-lhe Davi: De onde vens? E disse-lhe: Do acampamento de Israel escapei.
+1:4 E disse-lhe Davi: Que aconteceu? Conta-me, por favor. E disse que o povo fugiu da guerra, e também muitos do povo caíram e morreram, e também Saul e Jônatas, seu filho, morreram.
+1:5 E disse Davi ao moço que lhe contava: Como sabes que morreu Saul, e Jônatas, seu filho?
+1:6 E disse o moço que lhe contava: Acontecendo, aconteceu [que eu estava] no monte Gilboa, e eis que Saul [estava] recostado sobre a sua lança, e eis que os carros e os donos de cavalos o alcançavam.
+1:7 E voltou-se para trás de si, e viu-me, e chamou-me; e eu disse: Eis-me.
+1:8 E disse-me: Quem [és] tu? E eu disse-lhe: Amalequita [sou] eu.
+1:9 E disse-me: Põe-te, por favor, sobre mim e mata-me, porque me agarrou a vertigem, pois ainda toda a minha alma [está] em mim.
+1:10 E pus-me sobre ele e matei-o, porque sabia que não viveria depois de ter caído; e tomei o diadema que [estava] sobre a sua cabeça e o bracelete que [estava] sobre o seu braço, e os trouxe aqui ao meu senhor.
+1:11 E segurou Davi as suas vestes e rasgou-as, e também todos os homens que [estavam] com ele.
+1:12 E prantearam, e choraram, e jejuaram até à tarde por Saul, e por Jônatas, seu filho, e pelo povo de YHWH, e pela casa de Israel, porque caíram à espada.
+1:13 E disse Davi ao moço que lhe contava: De onde [és] tu? E disse: Filho de um homem estrangeiro, amalequita, [sou] eu.
+1:14 E disse-lhe Davi: Como não temeste estender a tua mão para destruir o ungido de YHWH?
+1:15 E chamou Davi a um dos moços e disse: Aproxima-te, arremete contra ele. E feriu-o, e ele morreu.
+1:16 E disse-lhe Davi: O teu sangue [seja] sobre a tua cabeça, porque a tua boca respondeu contra ti, dizendo: Eu matei o ungido de YHWH.
+1:17 E lamentou Davi esta lamentação sobre Saul e sobre Jônatas, seu filho.
+1:18 E disse que se ensinasse aos filhos de Judá [o] arco; eis que [está] escrito no livro do Reto:
+1:19 O ornamento, ó Israel, sobre os teus altos [está] morto; como caíram os valentes!
+1:20 Não conteis em Gate, não anuncieis nas ruas de Asquelom; para que não se alegrem as filhas dos filisteus, para que não exultem as filhas dos incircuncisos.
+1:21 Montes de Gilboa, nem orvalho nem chuva [haja] sobre vós, nem campos de ofertas; porque ali foi rejeitado o escudo dos valentes, o escudo de Saul, não ungido com azeite.
+1:22 Do sangue dos mortos, da gordura dos valentes, o arco de Jônatas não retrocedia para trás, e a espada de Saul não voltava de mãos vazias.
+1:23 Saul e Jônatas, os amados e os agradáveis, na sua vida e na sua morte não se separaram; mais do que águias eram ligeiros, mais do que leões eram fortes.
+1:24 Filhas de Israel, por Saul chorai, o que vos vestia de escarlate com delícias, o que fazia subir enfeite de ouro sobre a vossa veste.
+1:25 Como caíram os valentes no meio da guerra! Jônatas, sobre os teus altos [está] morto.
+1:26 Angústia [há] para mim por ti, meu irmão Jônatas; muito agradável me eras; maravilhoso era o teu amor para mim, mais do que o amor de mulheres.
+1:27 Como caíram os valentes, e pereceram as armas de guerra!
+
+2:1 E aconteceu, depois disso, que Davi consultou a YHWH, dizendo: Subirei a uma das cidades de Judá? E disse-lhe YHWH: Sobe. E disse Davi: Para onde subirei? E disse: Para Hebrom.
+2:2 E subiu para lá Davi, e também as suas duas mulheres, Ainoã, a jezreelita, e Abigail, mulher de Nabal, o carmelita.
+2:3 E os seus homens, que [estavam] com ele, fez Davi subir, cada um e a sua casa; e habitaram nas cidades de Hebrom.
+2:4 E vieram os homens de Judá e ungiram ali a Davi por rei sobre a casa de Judá. E contaram a Davi, dizendo: Os homens de Jabes-Gileade [foram os] que sepultaram Saul.
+2:5 E enviou Davi mensageiros aos homens de Jabes-Gileade, e disse-lhes: Benditos [sede] vós de YHWH, que fizestes esta bondade ao vosso senhor, a Saul, e o sepultastes.
+2:6 E agora, faça YHWH convosco bondade e verdade; e também eu farei convosco este bem, porque fizestes esta coisa.
+2:7 E agora, fortaleçam-se as vossas mãos, e sede filhos de força, porque morreu o vosso senhor Saul; e também a mim ungiu a casa de Judá por rei sobre eles.
+2:8 E Abner, filho de Ner, chefe do exército que [era] de Saul, tomou a Is-Bosete, filho de Saul, e fê-lo passar a Maanaim.
+2:9 E fê-lo reinar sobre Gileade, e sobre o assurita, e sobre Jezreel, e sobre Efraim, e sobre Benjamim, e sobre Israel, todo ele.
+2:10 Filho de quarenta anos [era] Is-Bosete, filho de Saul, quando reinou sobre Israel, e dois anos reinou; somente a casa de Judá seguia a Davi.
+2:11 E foi o número dos dias que Davi foi rei em Hebrom sobre a casa de Judá sete anos e seis meses.
+2:12 E saiu Abner, filho de Ner, e os servos de Is-Bosete, filho de Saul, de Maanaim para Gibeom.
+2:13 E Joabe, filho de Zeruia, e os servos de Davi saíram e os encontraram junto ao açude de Gibeom, juntos; e assentaram-se estes junto ao açude de um lado, e aqueles junto ao açude do outro.
+2:14 E disse Abner a Joabe: Levantem-se, por favor, os moços e divirtam-se diante de nós. E disse Joabe: Levantem-se.
+2:15 E levantaram-se e passaram em número: doze de Benjamim e de Is-Bosete, filho de Saul, e doze dos servos de Davi.
+2:16 E agarrou cada um a cabeça do seu próximo, e a sua espada [meteu] no lado do seu próximo, e caíram juntos; e chamou-se àquele lugar Helcate-Hazurim, que [está] em Gibeom.
+2:17 E foi a guerra dura em extremo naquele dia; e foram feridos Abner e os homens de Israel diante dos servos de Davi.
+2:18 E estavam ali os três filhos de Zeruia: Joabe, e Abisai, e Asael; e Asael [era] ligeiro nos seus pés, como uma das gazelas que [estão] no campo.
+2:19 E perseguiu Asael atrás de Abner, e não se inclinou para ir à direita nem à esquerda de atrás de Abner.
+2:20 E voltou-se Abner para trás de si e disse: És tu este, Asael? E disse: Eu [sou].
+2:21 E disse-lhe Abner: Inclina-te para a tua direita ou para a tua esquerda, e agarra para ti um dos moços, e toma para ti o seu despojo. E não quis Asael desviar-se de atrás dele.
+2:22 E tornou ainda Abner a dizer a Asael: Desvia-te de atrás de mim; por que te ferirei [lançando-te] por terra? E como levantarei a minha face para Joabe, teu irmão?
+2:23 E recusou desviar-se; e feriu-o Abner no ventre com a parte de trás da lança, e saiu-lhe a lança por detrás, e caiu ali e morreu no seu lugar. E aconteceu que todo o que vinha ao lugar onde caíra Asael e morrera, parava.
+2:24 E perseguiram Joabe e Abisai atrás de Abner; e o sol se punha quando eles chegaram à colina de Amá, que [está] diante de Gia, no caminho do deserto de Gibeom.
+2:25 E ajuntaram-se os filhos de Benjamim atrás de Abner, e formaram um só molho, e puseram-se no cume de uma colina.
+2:26 E chamou Abner a Joabe e disse: Para sempre devorará a espada? Não sabes que amargura haverá no fim? E até quando não dirás ao povo que volte de atrás dos seus irmãos?
+2:27 E disse Joabe: Vive Deus, que, se não tivesses falado, então [somente] pela manhã o povo se teria retirado, cada um de atrás do seu irmão.
+2:28 E tocou Joabe o shofar, e parou todo o povo, e não perseguiram mais atrás de Israel, e não tornaram mais a pelejar.
+2:29 E Abner e os seus homens andaram pela planície toda aquela noite; e passaram o Jordão, e andaram por todo o Bitrom, e vieram a Maanaim.
+2:30 E Joabe voltou de atrás de Abner e ajuntou todo o povo; e faltavam dos servos de Davi dezenove homens e Asael.
+2:31 E os servos de Davi tinham ferido de Benjamim e dos homens de Abner; trezentos e sessenta homens morreram.
+2:32 E levantaram Asael e sepultaram-no na sepultura de seu pai, que [está em] Belém. E andaram toda a noite Joabe e os seus homens, e amanheceu-lhes em Hebrom.
