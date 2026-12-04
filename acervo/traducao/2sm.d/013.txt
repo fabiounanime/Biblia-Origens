@@ -4,7 +4,9 @@
 # Ketiv/qere (traduzido o qere): 13:8, 13:34, 13:37, 14:7, 14:11, 14:22, 14:30, 15:8, 15:20,
 # 15:28, 16:2, 16:8, 16:10, 16:12, 16:18, 16:23 (qere sem ketiv), 17:12, 18:3, 18:8, 18:12,
 # 18:13, 18:17, 18:18, 18:20 (qere sem ketiv correspondente em כֵּן), 19:7, 19:19, 19:32, 19:41,
-# 20:5, 20:8, 20:14, 20:23, 20:25.
+# 20:5, 20:8, 20:14, 20:23, 20:25, 21:4, 21:6, 21:9, 21:12, 21:16, 21:20, 21:21, 22:8, 22:15,
+# 22:23, 22:33, 22:34, 22:51, 23:8, 23:9, 23:13, 23:18, 23:20, 23:21, 23:35, 23:37, 24:14,
+# 24:16, 24:18, 24:22.
 
 13:1 E aconteceu, depois disso, que Absalão, filho de Davi, tinha uma irmã formosa, e o seu nome [era] Tamar; e amou-a Amnom, filho de Davi.
 13:2 E angustiou-se Amnom até adoecer por causa de Tamar, sua irmã, porque ela [era] virgem; e era difícil aos olhos de Amnom fazer-lhe alguma coisa.
@@ -276,3 +278,144 @@
 20:24 e Adorão, sobre o tributo de trabalho; e Josafá, filho de Ailude, [era] o cronista;
 20:25 e Seva, escrivão; e Zadoque e Abiatar, sacerdotes;
 20:26 e também Ira, o jairita, era sacerdote de Davi.
+
+21:1 E houve fome nos dias de Davi, três anos, ano após ano; e buscou Davi a face de YHWH. E disse YHWH: [É] por causa de Saul e da casa de sangue, porque matou os gibeonitas.
+21:2 E chamou o rei os gibeonitas e disse-lhes (e os gibeonitas não [eram] dos filhos de Israel, mas do restante dos amorreus; e os filhos de Israel lhes tinham jurado, e Saul procurou feri-los no seu zelo pelos filhos de Israel e Judá),
+21:3 e disse Davi aos gibeonitas: Que farei por vós? E com que farei expiação, para que abençoeis a herança de YHWH?
+21:4 E disseram-lhe os gibeonitas: Não [temos questão de] prata nem ouro com Saul e com a sua casa, nem [cabe] a nós matar alguém em Israel. E disse: O que vós disserdes, farei por vós.
+21:5 E disseram ao rei: O homem que nos consumiu e que maquinou contra nós, para que fôssemos destruídos, sem permanecer em todo o território de Israel,
+21:6 sejam-nos dados sete homens dos seus filhos, e os penduraremos para YHWH em Gibeá de Saul, o escolhido de YHWH. E disse o rei: Eu [os] darei.
+21:7 E poupou o rei a Mefibosete, filho de Jônatas, filho de Saul, por causa do juramento de YHWH que [havia] entre eles, entre Davi e Jônatas, filho de Saul.
+21:8 E tomou o rei os dois filhos de Rispa, filha de Aiá, que ela dera à luz a Saul, Armoni e Mefibosete, e os cinco filhos de Mical, filha de Saul, que ela dera à luz a Adriel, filho de Barzilai, o meolatita.
+21:9 E os deu na mão dos gibeonitas, e eles os penduraram no monte diante de YHWH; e caíram os sete juntos. E eles foram mortos nos dias da ceifa, nos primeiros, no começo da ceifa das cevadas.
+21:10 E tomou Rispa, filha de Aiá, o pano de saco e o estendeu para si sobre a rocha, desde o começo da ceifa até que se derramou água sobre eles desde os céus; e não deixou as aves dos céus pousar sobre eles de dia, nem os animais do campo de noite.
+21:11 E foi contado a Davi o que fizera Rispa, filha de Aiá, concubina de Saul.
+21:12 E foi Davi e tomou os ossos de Saul e os ossos de Jônatas, seu filho, dos senhores de Jabes-Gileade, que os tinham furtado da praça de Bete-Seã, onde os filisteus os penduraram, no dia em que os filisteus feriram Saul no Gilboa.
+21:13 E fez subir dali os ossos de Saul e os ossos de Jônatas, seu filho; e ajuntaram os ossos dos pendurados.
+21:14 E sepultaram os ossos de Saul e de Jônatas, seu filho, na terra de Benjamim, em Zela, na sepultura de Quis, seu pai; e fizeram tudo o que o rei ordenara. E Deus atendeu às súplicas pela terra depois disso.
+21:15 E houve ainda guerra dos filisteus com Israel; e desceu Davi, e os seus servos com ele, e guerrearam contra os filisteus; e Davi se cansou.
+21:16 E Isbi-Benobe, que [era] dos nascidos do Rafa, e o peso da sua lança [era] de trezentos [siclos] de peso de bronze, e ele [estava] cingido de [uma arma] nova, disse que feriria Davi.
+21:17 E socorreu-o Abisai, filho de Zeruia, e feriu o filisteu e matou-o. Então os homens de Davi lhe juraram, dizendo: Não sairás mais conosco à guerra, para que não apagues a lâmpada de Israel.
+21:18 E aconteceu, depois disso, que houve ainda a guerra em Gobe com os filisteus; então Sibecai, o husatita, feriu Safe, que [era] dos nascidos do Rafa.
+21:19 E houve ainda a guerra em Gobe com os filisteus; e Elanã, filho de Jaaré-Oregim, o belemita, feriu Golias, o geteu; e a madeira da sua lança [era] como o rolo dos tecelões.
+21:20 E houve ainda guerra em Gate; e havia um homem de [grande] estatura, e os dedos das suas mãos e os dedos dos seus pés [eram] seis e seis, vinte e quatro em número; e também ele nascera ao Rafa.
+21:21 E afrontou Israel; e feriu-o Jônatas, filho de Simeia, irmão de Davi.
+21:22 Estes quatro nasceram ao Rafa em Gate; e caíram pela mão de Davi e pela mão dos seus servos.
+
+22:1 E falou Davi a YHWH as palavras deste cântico, no dia em que YHWH o livrou da palma de todos os seus inimigos e da palma de Saul.
+22:2 E disse: YHWH [é] a minha rocha, e a minha fortaleza, e o meu libertador para mim;
+22:3 Deus da minha rocha, nele me refugiarei; meu escudo e chifre da minha salvação, meu alto refúgio e meu abrigo, meu salvador; da violência me salvas.
+22:4 Digno de louvor, invocarei YHWH, e dos meus inimigos serei salvo.
+22:5 Porque me cercaram as ondas da morte, as torrentes de vileza me aterrorizaram.
+22:6 Os laços do Sheol me rodearam, as armadilhas da morte me surpreenderam.
+22:7 Na minha angústia invoquei YHWH, e ao meu Deus invoquei; e desde o seu templo ouviu a minha voz, e o meu clamor [chegou] aos seus ouvidos.
+22:8 E abalou-se e estremeceu a terra, os fundamentos dos céus se agitaram e se abalaram, porque ele se irou.
+22:9 Subiu fumaça das suas narinas, e fogo da sua boca devorava; brasas se acenderam dele.
+22:10 E inclinou os céus e desceu, e escuridão densa [estava] debaixo dos seus pés.
+22:11 E montou sobre um querubim e voou, e foi visto sobre as asas do vento.
+22:12 E pôs trevas ao redor de si [como] tendas, ajuntamento de águas, nuvens espessas dos céus.
+22:13 Do resplendor diante dele se acenderam brasas de fogo.
+22:14 Trovejou YHWH desde os céus, e o Altíssimo deu a sua voz.
+22:15 E enviou flechas e os espalhou; relâmpago, e [os] perturbou.
+22:16 E apareceram os leitos do mar, descobriram-se os fundamentos do mundo, pela repreensão de YHWH, pelo sopro do vento das suas narinas.
+22:17 Enviou desde o alto, tomou-me, tirou-me de muitas águas.
+22:18 Livrou-me do meu inimigo forte, dos que me odiavam, porque eram mais fortes do que eu.
+22:19 Surpreenderam-me no dia da minha calamidade, e YHWH foi o meu apoio.
+22:20 E tirou-me para o lugar espaçoso; resgatou-me, porque se agradou de mim.
+22:21 Recompensou-me YHWH conforme a minha justiça, conforme a pureza das minhas mãos me restituiu.
+22:22 Porque guardei os caminhos de YHWH, e não fui perverso [afastando-me] do meu Deus.
+22:23 Porque todos os seus juízos [estão] diante de mim, e dos seus estatutos, não me desviarei deles.
+22:24 E fui íntegro para com ele, e guardei-me da minha iniquidade.
+22:25 E restituiu-me YHWH conforme a minha justiça, conforme a minha pureza diante dos seus olhos.
+22:26 Com o bondoso te mostras bondoso, com o valente íntegro te mostras íntegro.
+22:27 Com o puro te mostras puro, e com o perverso te mostras astuto.
+22:28 E ao povo aflito salvas, e os teus olhos [estão] sobre os altivos, para os abater.
+22:29 Porque tu [és] a minha lâmpada, YHWH; e YHWH ilumina as minhas trevas.
+22:30 Porque contigo correrei contra uma tropa, com o meu Deus saltarei um muro.
+22:31 O Deus, íntegro [é] o seu caminho; a palavra de YHWH [é] refinada; escudo [é] ele para todos os que nele se refugiam.
+22:32 Porque quem [é] Deus além de YHWH? E quem [é] rocha além do nosso Deus?
+22:33 O Deus [é] a minha fortaleza de força, e torna íntegro o meu caminho.
+22:34 Faz os meus pés como os das corças, e sobre os meus altos me põe de pé.
+22:35 Ensina as minhas mãos para a guerra, e os meus braços curvam um arco de bronze.
+22:36 E deste-me o escudo da tua salvação, e a tua resposta me engrandece.
+22:37 Alargas o meu passo debaixo de mim, e não vacilaram os meus tornozelos.
+22:38 Perseguirei os meus inimigos e os destruirei, e não voltarei até os consumir.
+22:39 E consumi-os e os esmaguei, e não se levantarão; e caíram debaixo dos meus pés.
+22:40 E cingiste-me de força para a guerra, fizeste curvar debaixo de mim os que se levantavam contra mim.
+22:41 E dos meus inimigos me deste a nuca, os que me odiavam, e os exterminei.
+22:42 Olharam, e não [houve] salvador; para YHWH, e não lhes respondeu.
+22:43 E os moí como o pó da terra, como a lama das ruas os esmiucei, os pisei.
+22:44 E livraste-me das contendas do meu povo; guardas-me para cabeça das nações; um povo que não conheci me servirá.
+22:45 Os filhos de estrangeiro se submeterão fingidamente a mim; ao ouvir do ouvido me obedecerão.
+22:46 Os filhos de estrangeiro desfalecerão e sairão tremendo das suas fortificações.
+22:47 Vive YHWH, e bendita [seja] a minha rocha; e exaltado seja o Deus da rocha da minha salvação,
+22:48 o Deus que me dá vinganças e faz descer povos debaixo de mim,
+22:49 e que me tira dentre os meus inimigos; e acima dos que se levantam contra mim me exaltas, do homem de violências me livras.
+22:50 Por isso te louvarei, YHWH, entre as nações, e ao teu nome cantarei.
+22:51 Torre de salvações [é ele] para o seu rei, e faz bondade ao seu ungido, a Davi e à sua semente, para sempre.
+
+23:1 E estas [são] as últimas palavras de Davi: Dito de Davi, filho de Jessé, e dito do homem que foi levantado ao alto, o ungido do Deus de Jacó, e o agradável dos cânticos de Israel.
+23:2 O Espírito de YHWH falou em mim, e a sua palavra [esteve] sobre a minha língua.
+23:3 Disse o Deus de Israel, a mim falou a Rocha de Israel: O que domina sobre o homem [com] justiça, o que domina [no] temor de Deus,
+23:4 e [é] como a luz da manhã, [quando] nasce o sol, manhã sem nuvens; do resplendor, da chuva, [brota] a erva da terra.
+23:5 Porque não [é] assim a minha casa com Deus? Porque uma aliança eterna pôs para mim, ordenada em tudo e guardada; porque toda a minha salvação e todo o [meu] desejo, não [os] fará brotar?
+23:6 E a vileza, como espinho lançado fora [são] todos eles, porque não se tomam com a mão.
+23:7 E o homem que os tocar se arma de ferro e de haste de lança; e com fogo queimando serão queimados no lugar.
+23:8 Estes [são] os nomes dos valentes que Davi [tinha]: Josebe-Bassebete, o taquemonita, cabeça dos três; ele [era] Adino, o eznita, [que se lançou] contra oitocentos feridos de uma vez.
+23:9 E depois dele, Eleazar, filho de Dodô, filho de Aoí, entre os três valentes com Davi, quando desafiaram os filisteus que ali se ajuntaram para a guerra, e subiram os homens de Israel.
+23:10 Ele se levantou e feriu os filisteus, até que se cansou a sua mão, e a sua mão se pegou à espada; e fez YHWH grande salvação naquele dia; e o povo voltou atrás dele somente para despojar.
+23:11 E depois dele, Samá, filho de Agé, o hararita. E ajuntaram-se os filisteus numa tropa, e havia ali um pedaço de campo cheio de lentilhas; e o povo fugiu de diante dos filisteus.
+23:12 E pôs-se ele no meio do pedaço, e o livrou, e feriu os filisteus; e fez YHWH grande salvação.
+23:13 E desceram três dos trinta chefes, e vieram a Davi no [tempo da] ceifa, à caverna de Adulão; e uma tropa dos filisteus acampava no vale dos refains.
+23:14 E Davi [estava] então na fortaleza, e a guarnição dos filisteus [estava] então em Belém.
+23:15 E teve Davi um desejo, e disse: Quem me dará a beber água do poço de Belém, que [está] junto à porta!
+23:16 E romperam os três valentes pelo acampamento dos filisteus, e tiraram água do poço de Belém, que [está] junto à porta, e a tomaram, e a trouxeram a Davi; e ele não quis bebê-la, e a derramou a YHWH.
+23:17 E disse: Longe de mim, YHWH, fazer isto! Acaso [beberei] o sangue dos homens que foram com [risco das] suas almas? E não quis bebê-la. Estas coisas fizeram os três valentes.
+23:18 E Abisai, irmão de Joabe, filho de Zeruia, ele [era] cabeça dos três; e ele brandiu a sua lança contra trezentos feridos, e [tinha] nome entre os três.
+23:19 Dos três não [era] ele o mais honrado? E foi-lhes por chefe; e até aos [primeiros] três não chegou.
+23:20 E Benaia, filho de Joiada, filho de um homem de força, grande em feitos, de Cabzeel, ele feriu os dois [filhos] de Ariel de Moabe; e ele desceu e feriu o leão no meio do poço, no dia da neve.
+23:21 E ele feriu um homem egípcio, homem de aparência; e na mão do egípcio [havia] uma lança, e desceu a ele com um bordão, e arrancou a lança da mão do egípcio, e o matou com a sua própria lança.
+23:22 Estas coisas fez Benaia, filho de Joiada; e [tinha] nome entre os três valentes.
+23:23 Dos trinta [era] honrado, e até aos três não chegou; e Davi o pôs sobre a sua guarda.
+23:24 Asael, irmão de Joabe, [era] entre os trinta; Elanã, filho de Dodô, de Belém;
+23:25 Samá, o harodita; Elica, o harodita;
+23:26 Helez, o paltita; Ira, filho de Iques, o tecoíta;
+23:27 Abiezer, o anatotita; Mebunai, o husatita;
+23:28 Zalmom, o aoíta; Maarai, o netofatita;
+23:29 Helebe, filho de Baaná, o netofatita; Itai, filho de Ribai, de Gibeá dos filhos de Benjamim;
+23:30 Benaia, o piratonita; Hidai, dos ribeiros de Gaás;
+23:31 Abi-Albom, o arbatita; Azmavete, o barumita;
+23:32 Eliaba, o saalbonita; os filhos de Jásen; Jônatas;
+23:33 Samá, o hararita; Aião, filho de Sarar, o ararita;
+23:34 Elifelete, filho de Aasbai, filho do maacatita; Eliã, filho de Aitofel, o gilonita;
+23:35 Hezrai, o carmelita; Paarai, o arbita;
+23:36 Igal, filho de Natã, de Zobá; Bani, o gadita;
+23:37 Zeleque, o amonita; Naarai, o beerotita, que levava as armas de Joabe, filho de Zeruia;
+23:38 Ira, o itrita; Garebe, o itrita;
+23:39 Urias, o heteu. Ao todo, trinta e sete.
+
+24:1 E tornou a ira de YHWH a acender-se contra Israel, e incitou Davi contra eles, dizendo: Vai, conta Israel e Judá.
+24:2 E disse o rei a Joabe, chefe do exército, que [estava] com ele: Percorre, por favor, todas as tribos de Israel, desde Dã até Berseba, e passai em revista o povo, para que eu saiba o número do povo.
+24:3 E disse Joabe ao rei: E que YHWH, teu Deus, acrescente ao povo, como são e como são, cem vezes, e os olhos do meu senhor, o rei, o vejam; e o meu senhor, o rei, por que se agrada desta coisa?
+24:4 E prevaleceu a palavra do rei contra Joabe e sobre os chefes do exército; e saiu Joabe, e os chefes do exército, de diante do rei, para passar em revista o povo, Israel.
+24:5 E passaram o Jordão e acamparam em Aroer, à direita da cidade que [está] no meio do ribeiro de Gade, e até Jazer.
+24:6 E vieram a Gileade e à terra de Tatim-Hodsi; e vieram a Dã-Jaã, e ao redor, até Sidom.
+24:7 E vieram à fortaleza de Tiro e a todas as cidades dos heveus e dos cananeus; e saíram ao Neguebe de Judá, a Berseba.
+24:8 E percorreram toda a terra, e vieram a Jerusalém ao fim de nove meses e vinte dias.
+24:9 E deu Joabe ao rei o número da contagem do povo; e eram em Israel oitocentos mil homens de força, que desembainhavam espada, e os homens de Judá, quinhentos mil homens.
+24:10 E o coração de Davi o feriu, depois de ter contado o povo. E disse Davi a YHWH: Pequei muito no que fiz; e agora, YHWH, faze passar, por favor, a iniquidade do teu servo, porque agi muito tolamente.
+24:11 E levantou-se Davi pela manhã. E a palavra de YHWH veio a Gade, o profeta, vidente de Davi, dizendo:
+24:12 Vai e fala a Davi: Assim disse YHWH: Três [coisas] ponho sobre ti; escolhe para ti uma delas, e a farei a ti.
+24:13 E veio Gade a Davi e contou-lhe, e disse-lhe: Virão a ti sete anos de fome na tua terra? Ou três meses fugindo tu diante dos teus adversários, e eles perseguindo-te? Ou haverá três dias de peste na tua terra? Agora sabe e vê que palavra farei voltar ao que me enviou.
+24:14 E disse Davi a Gade: Estou em grande angústia. Caiamos, por favor, na mão de YHWH, porque muitas [são] as suas misericórdias, e na mão do homem não caia eu.
+24:15 E deu YHWH a peste em Israel, desde a manhã até ao tempo determinado; e morreram do povo, desde Dã até Berseba, setenta mil homens.
+24:16 E estendeu o anjo a sua mão para Jerusalém, para a destruir; e YHWH se arrependeu do mal e disse ao anjo que destruía o povo: Basta! Agora afrouxa a tua mão. E o anjo de YHWH estava junto à eira de Araúna, o jebuseu.
+24:17 E disse Davi a YHWH, quando viu o anjo que feria o povo, e disse: Eis que eu pequei, e eu procedi perversamente; e estas ovelhas, que fizeram? Seja, por favor, a tua mão contra mim e contra a casa de meu pai.
+24:18 E veio Gade a Davi naquele dia e disse-lhe: Sobe, levanta a YHWH um altar na eira de Araúna, o jebuseu.
+24:19 E subiu Davi conforme a palavra de Gade, como YHWH ordenara.
+24:20 E olhou Araúna, e viu o rei e os seus servos, que passavam para ele; e saiu Araúna e prostrou-se ao rei, com o rosto por terra.
+24:21 E disse Araúna: Por que vem o meu senhor, o rei, ao seu servo? E disse Davi: Para comprar de ti a eira, para edificar um altar a YHWH, e se detenha a matança de sobre o povo.
+24:22 E disse Araúna a Davi: Tome e faça subir o meu senhor, o rei, o que [for] bom aos seus olhos. Vê, o gado para o holocausto, e os trilhos e os utensílios do gado para a lenha.
+24:23 Tudo [isso] dá Araúna, ó rei, ao rei. E disse Araúna ao rei: YHWH, teu Deus, se agrade de ti.
+24:24 E disse o rei a Araúna: Não, mas comprando comprarei de ti por preço, e não farei subir a YHWH, meu Deus, holocaustos de graça. E comprou Davi a eira e o gado por cinquenta siclos de prata.
+24:25 E edificou ali Davi um altar a YHWH, e fez subir holocaustos e ofertas pacíficas; e YHWH atendeu às súplicas pela terra, e a matança se deteve de sobre Israel.
