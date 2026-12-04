@@ -1,5 +1,5 @@
 # 2 Samuel 1–12 — tradução direta do hebraico (Códice de Leningrado)
-# Primeira parte do livro; os capítulos 13–24 virão em 2sm.d/013.txt.
+# Primeira parte do livro; os capítulos 13–24 ficam em 2sm.d/013.txt.
 # Mesmas convenções e vocabulário de 1 Samuel (1sm.d/001.txt e 017.txt).
 #   - 1:19–27 é poesia (lamentação de Davi).
 

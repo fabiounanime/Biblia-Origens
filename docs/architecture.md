@@ -58,7 +58,8 @@ O projeto começou no Grok App Builder. Em outubro de 2026 saíram o contrato do
 
 Ainda ficam, por fazerem parte do login ou dos testes:
 
-- `src/lib/auth/gate-*`, `preview.ts`, `popup.server.ts` e `isolation.server.ts`: portão de login do Grok e popup de autenticação, desligados fora do sandbox. Removê-los é uma mudança de login, a ser feita com revisão de segurança.
+- O portão de login do Grok, o popup de autenticação e o intermediário `auth.grok.me` foram removidos (dez/2026): o login é e-mail e senha ou Google direto, com cookies `__Host-bo-auth.*`. `isolation.server.ts` continua, como proteção contra requisições de outros sites.
+- Vínculo de contas (`src/lib/auth/account-linking.ts`): o Google só se une a uma conta existente com e-mail confirmado. Sem confirmação de e-mail no app, quem se cadastrou com senha continua entrando com senha.
 - `scripts/with-app-env.mjs` (lê `.grok/app-env.json` se existir; neste projeto não existe e o login fica ligado), `scripts/check-auth-invariant.mjs`, `scripts/browser-smoke.mjs` e `scripts/preview.mjs`.
 - `src/lib/app-data/` e `src/lib/multiplayer/`: não usados pelo app.
 
