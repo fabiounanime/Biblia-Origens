@@ -38,6 +38,7 @@ function ptAuthError(error: AuthError): string {
 
 function ptSocialError(code: string): string {
   if (code === "access_denied") return "O login com Google foi cancelado.";
+  if (code === "account_not_linked") return "Já existe uma conta com este e-mail. Entre com e-mail e senha.";
   return "Não foi possível entrar com o Google. Tente de novo ou use e-mail e senha.";
 }
 

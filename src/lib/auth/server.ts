@@ -7,6 +7,7 @@ import { tanstackStartCookies } from "better-auth/tanstack-start";
 import { getCookie } from "@tanstack/react-start/server";
 import { randomBytes } from "node:crypto";
 import { Pool } from "pg";
+import { accountLinking } from "./account-linking";
 import { ensureDbReady, getPglite } from "../db";
 import { pgPoolOptions } from "../pg-options";
 import { emailAndPasswordEnabled } from "./email-password";
@@ -100,11 +101,7 @@ export const auth = betterAuth({
   // Tokens do Google ficam cifrados no banco.
   account: {
     encryptOAuthTokens: true,
-    accountLinking: {
-      enabled: true,
-      trustedProviders: ["google"],
-      requireLocalEmailVerified: false,
-    },
+    accountLinking,
   },
 
   // Cache the session in the short-lived signed `session_data` cookie so reads
