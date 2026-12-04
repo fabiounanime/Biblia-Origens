@@ -74,3 +74,28 @@
 20:1 | 8628 | tocar (instrumento)
 20:12 | 5437 | remover, rodear
 20:22 | 8628 | tocar (instrumento)
+
+# 2 Samuel 21–24
+21:6 | 3363 | pendurar
+21:9 | 3363 | pendurar
+21:12 | 1167 | senhor, dono
+21:13 | 3363 | pendurar
+21:15 | 5774 a | cansar-se
+22:5 | 5158 a | torrente, ribeiro
+22:6 | 2256 a | laço, corda
+22:21 | 1580 | recompensar
+22:26 | 8552 | mostrar-se íntegro
+22:27 | 6617 | mostrar-se astuto
+22:35 | 5181 | curvar
+22:36 | 6031 b | resposta
+22:39 | 398 | consumir
+22:45 | 3584 | submeter-se fingidamente
+22:46 | 2296 | sair tremendo, cingir-se
+23:6 | 5074 | lançar fora
+23:7 | 7675 | lugar, assento
+23:10 | 6584 | despojar
+23:21 | 7626 | bordão, vara
+23:35 | 2695 | Hezrai
+24:1 | 639 | ira
+24:14 | 6862 c | angústia
+24:22 | 6086 | lenha
