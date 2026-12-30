@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Bookmark, Cloud, CloudOff, LogOut, NotebookPen, RefreshCw } from "lucide-react";
+import { InstallApp } from "@/components/install-app";
 import { Page, Shell } from "@/components/shell";
 import { ReadingSettings } from "@/components/reading-settings";
 import { Avatar, SectionTitle, Segmented, cx } from "@/components/ui";
@@ -95,6 +96,8 @@ function ContaPage() {
             <span className="hidden sm:inline">{syncing ? "Sincronizando…" : "Sincronizar"}</span>
           </button>
         </section>
+
+        <InstallApp className="mt-4" />
 
         {/* Leitura */}
         <section className="mt-10">

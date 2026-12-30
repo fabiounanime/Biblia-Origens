@@ -58,6 +58,10 @@ export const Route = createRootRoute({
         children: `(function(){var h=location.hostname;if(h==="www.bibliaorigens.app"||/\\.workers\\.dev$/.test(h)){location.replace("https://bibliaorigens.app"+location.pathname+location.search+location.hash);return;}var st=navigator.standalone===true||(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches);if(st&&location.pathname==="/"){location.replace("/abrir"+location.search+location.hash);}})();`,
       },
       {
+        // A oferta de instalação pode chegar antes de o React carregar: guarda para o botão "Instalar app".
+        children: `(function(){function c(){window.dispatchEvent(new Event("bo:install-change"));}window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.boInstallPrompt=e;c();});window.addEventListener("appinstalled",function(){window.boInstallPrompt=null;window.boInstalled=true;c();});})();`,
+      },
+      {
         children: `(function(){try{var r=localStorage.getItem("bo-study-v1");if(!r)return;var s=JSON.parse(r);if(s.theme==="light"||s.theme==="sepia")document.documentElement.classList.add("light");if(s.theme==="sepia")document.documentElement.classList.add("theme-sepia");if(s.fontScale)document.documentElement.dataset.scale=s.fontScale;}catch(e){}})();`,
       },
     ],
