@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Bookmark, BookOpen, CircleCheck, NotebookPen } from "lucide-react";
+import { InstallApp } from "@/components/install-app";
 import { Shell } from "@/components/shell";
 import { SectionTitle, cx } from "@/components/ui";
 import { useCurrentUser } from "@/lib/auth/use-current-user";
@@ -75,6 +76,8 @@ function Inicio() {
           {greeting()}
           {firstName ? `, ${firstName}` : ""}. O que vamos ler hoje?
         </h1>
+
+        <InstallApp dismissible className="mt-6" />
 
         {/* Grade principal: continuar, versículo do dia e as partes da Bíblia */}
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
