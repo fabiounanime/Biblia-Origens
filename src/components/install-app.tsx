@@ -28,7 +28,9 @@ function isStandalone(): boolean {
 /** Passo a passo para quando o navegador não oferece a janela de instalação. */
 function manualSteps(ua: string): string {
   if (/SamsungBrowser/i.test(ua)) return "Toque no menu ☰, depois em “Adicionar página a” e “Tela inicial”.";
-  if (/iPhone|iPad|iPod/i.test(ua)) return "No Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.";
+  // O iPad se apresenta como Mac no Safari; a tela de toque o distingue.
+  const ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  if (ios) return "No Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.";
   return "Abra o menu ⋮ do navegador e toque em “Instalar app” ou “Adicionar à tela inicial”.";
 }
 
